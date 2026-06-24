@@ -1,0 +1,4332 @@
+class 1:
+Full stack python
+
+	1. Python language
+		Core python
+		Advance Python
+	2. Web Application Development
+		UI Technologies
+			HTML
+			CSS
+			JavaScript
+			jQuery
+			BootStrap
+		Frameworks / CMS
+			Django
+			Flask
+		REST API
+
+
+ Introduction to Python
+
+1.  Python language has been developed in the year 1989 by Guido Van Rossum at CWI in Netherlands as a successive language to ABC language.
+     CWI - Centrum Whiskund Informatica -  National Research Institute for Maths and Computer Science.
+
+	Language - Medium of communication - with a device (computers)	- 	thru set of instructions (program)
+																							|_ unprocessed
+																							|_ processing
+																							|_ processed
+		Examples:	C, C++, Python, Java, C#.NET, ..........etc.
+
+	Types of Languages
+		a. High Level Language
+		b. Low Level Language
+		c. Middle Level Language
+
+	Note:
+		Machine Language (Native code)
+
+	Package - A software which is used to achive a specific task.
+		
+		Examples: MS-Office, Databases, Games, ......etc.
+
+
+ It is made available for public in the year 1991. 
+ Python is now owned by PSF (Python Software Foundation) and it has introduced its 1st version in 1994.
+ Python is named after a comedy tv show/group "Monty Python", since Python is fun to use for programming.
+
+2. It is general purpose,  modern, high level and object oriented language.
+
+	General purpose	-	Python can be used for developing wide variety of applications like;
+							desktop applications, web applications, database applications, games, network programming, data 									analysis applications, AI applications, IoT applications, machine learning applications, .......etc.
+	Modern			-	Easy to read, powerful development, flexible in writing, actively used in real world applications.
+	High Level			-	It hides hardware details and lets us think more about what to do not how what hardware does.
+	Object oriented		-	It supports OOPs principles like abstraction, encapsulation, inheritance, polymorphism, ......etc.
+
+3. It is easy to program and read.
+4. Python has been developed with programming features extracted from different languages;
+	a. Functional programming - From C-Language
+	b. OOPs programming - From C++ Language
+	c. Scripting - From PERL and Shell Scripting
+	d. Modular programming - From Modula-3
+5. Most of the syntaxes in python are derived from C-Language.
+6. Python programs run unchanged on all major platforms like windows, Linux, Mac, ....etc.
+7. Python is open source language, where its source code is publicly available. Anyone can use, view, modify and distribute it.
+
+class 2:
+
+Use of Python
+	Python is used to develop different types of applications;
+
+a. for developing desktop applications
+b. for developing web applications
+c. for developing database applications
+d. for developing games.
+e. for network programming.
+f. for developing data analysis applications.
+g. for developing AI (Artificial Intelligence) applications.
+h. for developing IoT applications (Internet of Things)
+i. for developing machine learning apps....... etc.
+
+Refer to UsesPython.png
+
+Versions of Python
+
+There are many versions of python since its release in 1994.
+
+1. Python version contains 3 divisions;
+	a. Major version		
+	b. Minor version		
+	c. Micro version			
+
+2. Python 3 does not provide backward compatibility to Python 2. Hence there is no guarantee that Python 2 Programs are executed on Python 3.
+
+		Python-2									Python-3
+		print output command						print()	function
+		character set - bytes (ASCII/ANSI)			character set - (UTF) Unicode
+
+
+class 3:
+Flavours of Python
+
+1. CPython (Python)
+	The default and official Python implementation.
+	It is implemented in C-Programming language.
+	It converts python code using standard functions of c-language.
+	It is possible to run/execute programs written in c-language using cpython.
+	Huge library and community support.
+
+2. IronPython
+	Implemented in C#.
+	Runs on .NET/CLR
+	Integrates with .NET libraries.
+
+3. Jython or JPython
+	It is designed to run on java platform.
+	It is for Java Applications and runs on JVM (Java Virtual Machine)
+
+4. RubyPython
+	It constructs a bridge between ruby and python interpreters.
+
+5. AnacondaPython
+	It is free and open-source distribution of Python and R programming languages for scientific computing.
+	Best for Data Science.
+
+6. PyPy
+	Python implemented in Python.
+	The advantage of this flavour is improved performance becoz JIT (Just in time) compiler is available in PVM (Python Virtual Machine).
+	Much faster than cpython but has some compatibility issues.
+
+7. MicroPython
+	Lightweight python for microcontrollers.
+	used in IoT, embedded systems.
+
+8. Pythonxy
+	It is a free scientific and engineering development software for numerical calculations, data analysis and data visualization.
+
+9. Portable Python (WinPython is flavour of portable python for Win OS)
+	It is Preconfigured and any time, any where can run directly from USB / External hard disk storage device.
+	It is for Windows OS.
+
+10. Stackless Python
+	It is modified version of python.
+	Designed for high concurrency and multi tasking.
+	It can be used in game development, embedded systems, high-concurrency applications, ....etc.
+
+Features of python
+
+1. Readable and Maintainable code
+	a. Python is simple programming language.
+	b. Compared to other programming languages Python has less number  of lines to code.
+	c. It is easy to learn, read and write the code.
+
+2. Portability
+	a. Python code is portable.
+	b. Hence we can transfer the python program developed on one platform to another platform.
+	c. It can provide same execution and same output on every platform.
+
+3. Multiple programming paradigms (support)
+	a. Python programs can be developed using procedural features and object oriented features.
+	b. Hence we can have reusability and security to applications.
+
+4. Platform independent
+	a. Program developed in python can run on any platform without rewriting the code.
+	b. Internally PVM takes responsibility to convert to native code of that platform.
+
+5. Freeware and Open Source
+	a. Python is freely available for everyone. It is freely available on its official website www.python.org.
+	b. The open-source means, "Anyone can download its source code"
+
+6. Integrated
+	Python can be easily integrated with languages like C, C++, Java, ......etc.
+
+7. Dynamically typed.
+	Python features dynamic type system and automatic memory management.
+	Based on the value provided as input at runtime, type is decided
+
+
+class 4:
+
+			Download and install python language
+
+
+To download Python language;
+			www.python.org (official website)
+
+	From Downloads tab, download the python installation setup file for windows OS.
+	Click on Python 3.12.9
+	It will download the software with the following application i.e. .exe file
+				python-3.12.9-amd64.exe
+
+Installation of Python language;
+
+	Select the downloaded application - python-3.12.9-amd64.exe - right click - and click on run as administrator
+	Check Add Python.exe to PATH
+	Click on Customize installation
+	Click Next
+	Customize install location
+	C:\Python312
+	Click on install
+
+Note:
+	What is the location of Python software dump?
+		C:\Users\user\Downloads\python-3.12.9-amd64.exe
+
+	What is the installed location of Python software?
+		C:\Python312
+
+	Can we install Python software side-by-side(multiple versions of python software)
+		Yes
+	
+
+															Interactive Mode and Script Mode
+
+Interactive Mode
+
+1. In this mode as we enter a command followed by an Enter key will instantly provides output in the same environment.
+2. It is used to write small programs and hence suitable for beginners.
+
+To open python command shell - interactive mode
+
+Start	-> 	run -> cmd 	-> click ok
+
+To check the version of python;
+
+C:\......> py --version
+3.12.9
+C:\......> python --version
+3.12.9
+C:\......> py -V
+3.12.9
+C:\......> python -V
+3.12.9
+
+To enter into interactive mode;
+
+C:\......> py (or) python
+>>> 
+
+To activate help utility
+
+>>> help()
+help> 
+
+To exit from help utility
+
+help> quit
+>>>
+
+To exit from command shell;
+
+>>> exit()		(or)		Ctrl+Z	/	F6
+
+
+Script Mode
+
+1. In this mode, python program is written in a file.
+2. Later the file is saved with extension .py
+3. It is used to develop large programs.
+4. As program is stored in a file, it can be opened as many times we want and can be edited for any number of times.
+5. It is much preferred than interactive mode by python experts.
+
+Differences between Interactive Mode and Script Mode
+
+	Interactive Mode			Script Mode
+
+1. Code cant be saved			1. Code can be saved
+2. Used for writing less 		2. Used for writing huge instructions code
+   instructions code.
+3. Editing is tedious			3. Editing is easy
+4. It is used by beginners		4. It is used by experts
+5. It is a way of writing a 		5. It is created thru a file and then it is given    code in a line and executing in 	to python interpreter, which will read the code, 
+   the same environment			debug the code and then execute the code. 
+
+Steps involved in writing and executing the code in script mode
+
+Step 1: Use any editor for writing the code in script mode (ex: notepad, editplus, notepad++, ......etc.)
+Step 2: Save the code in a file with extension .py
+Step 3: Goto command prompt and execute the code in the following way;
+C:\.......> py file_name.py
+Step 4: It will produce the desired result.
+
+
+			Programming Languages vs Scripting Languages
+
+
+	Programming Languages			Scripting Languages
+
+	1. These languages are used to		1. These languages are used develop 
+	 develop various types			applications for a specific runtime
+	 of applications like; 			environment like;
+		desktop applications, 			Server,	
+		mobile applications, 			Browser,
+		networking applications, 		Shell
+		games, .....etc.							    
+																		Types of scripting languages
+																		a. Client side scripting languages								b. Server side scripting languages
+
+	2. Uses compilers			2. Uses interpreters
+	3. Fast in execution			3. Slow in execution
+	4. Generates .exe file			4. No .exe file
+	5. All programming languages are not 	5. All scripting languages are 
+	scripting languages.			programming languages.
+	6. Total code is converted		6. Converts the code line-by-line.
+
+
+
+class 5:
+Identifiers, Keywords, Variables, Data Types
+
+Identifiers	-	refer to .png file
+
+Keywords
+
+1. Keywords are special words provided by python software and it has a specific meaning 
+2. Keywords are also called as reserved words.
+3. The work of a keyword is fixed (which means it cant be altered)
+4. Python provides 35 keywords.
+5. Among 35 keywords there are 3 keywords whose initial character is capital letter 
+	True, False, None and they can be used as data/value/object.
+6. Keywords cant be used as identifiers.
+
+To get list of keywords
+
+Method 1:
+
+>>> help()
+help> keywords
+
+Method 2:
+
+>>> help('keywords')
+
+Method 3:
+
+using keyword module and this module provides a variable called "kwlist" and it is of list type.
+It displays all the keywords in square brackets and in the form of strings.
+
+>>> import keyword
+>>> keyword.kwlist
+
+To get list of modules
+
+>>> help()
+help> modules
+
+	(or)
+
+>>> help('modules')
+
+To get the path of keyword module;
+
+>>> help('keyword')
+	C:\Python312\lib\keyword.py
+>>> import keyword
+>>> keyword.__file__		( __file__ 	- 	special variable of python)
+"C:\\Python312\\lib\\keyword.py"
+
+To test whether a keyword is valid or invalid
+
+	keyword module provides a function called iskeyword()
+	It returns boolean value.
+	Returns True if it is a valid keyword else returns False.
+
+>>> import keyword
+>>> keyword.iskeyword('break')
+True
+>>> keyword.iskeyword('is')
+True
+>>> keyword.iskeyword('for')
+True
+>>> keyword.iskeyword('naresh')
+False
+>>> keyword.iskeyword('True')
+True
+>>> keyword.iskeyword('False')
+True
+>>> keyword.iskeyword('true')
+False
+
+To know which version of python and which flavour of python is installed in a machine
+
+	Inorder to display version and flavour of python, sys module can be used.
+
+>>> import sys
+>>> sys.version
+'3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]'
+>>> sys.implementation.name
+'cpython'
+>>>
+
+
+class 6:
+Variables
+
+Variables are classified into 2 types;
+	a. Application variables - which are used in programming
+	b. Environment variables - which are created at OS.
+			SET - to create environment variable with value.
+			ECHO - to display value of a variable.
+		These variables can be created for temporary and can also be created for permanent.
+		Variables created in OS are case insensitive.
+
+Python variables
+
+1. Variable is a label for a location in memory.
+2. In Python, variables do not store data directly instead, they act as references (pointers) to objects/data/value created in memory.
+3. Variables dont require declaration.
+4. In Python memory is divided into 2 regions;
+	a. Stack Memory
+	b. Heap Memory
+	
+	a. Stack Memory
+	   This stores function calls and references (the variable names themselves).
+	   When we call a function, a new "stack" is created to hold its local variables.
+	   It is managed automatically by the Python interpreter.
+	   It works in LIFO (Last In First Out).
+	b. Heap Memory
+	   Memory used for dynamic memory allocation.
+	   All objects (integers, strings, lists, tuples,.... etc.) and data structures 	   are stored in this memory. 
+	   This is managed by Python Memory Manager thru reference count and garbage collection.
+	   Memory will be freed when objects reference count becomes zero.
+		
+	Stack and Heap memory 	-	refer to .png file
+	Example of stack and heap memory for integer object - refer to .png file
+
+5. object has a type not the variable. A variable can hold objects of different types whenever required.
+6. Interning in Python
+	Interning is a memory optimization technique in Python where interpreter keeps a single shared object for certain values instead of creating multiple identical objects, which saves memory and can improve performance.
+	Example : For Integer Interning - CPython - Automatically interns a specific range of integers from -5 to 256.
+
+	How interning works?
+		When we assign a value to a variable, Python checks if that specific value already exists in "intern pool".
+		If found, then python points the new variable to the existing objects memory address.
+		If not found, then python creates a new object and add it to the pool for future reuse.
+
+	Working of variables with intern and without intern - refer to .png file
+
+
+type()		It is a built-in function which returns the type of object.
+__class__	This special variable/attribute also returns the type of object.
+
+>>> a=34
+>>> type(a)
+<class 'int'>
+>>> a.__class__
+<class 'int'>
+
+id()		It is a built-in function which returns reference/address of object in
+		heap memory.
+
+>>> id(a)
+
+print()		It is an built-in output function.
+
+>>> a
+34
+>>> print(a)
+34
+
+Example:
+
+>>> x=True
+>>> type(x)
+<class 'bool'>
+>>> y=12.22
+>>> type(y)
+<class 'float'>
+>>> z='hyd'
+>>> type(z)
+<class 'str'>
+>>> print(x, y, z)
+True  12.22  hyd
+
+class 7:
+
+Data Types
+
+1. Python variables do not require explicit type declaration.
+2. In Python, Interpreter determines the type based on the assigned value at runtime. Hence it is called dynamically typed language.
+3. Every value in Python is an object belonging to a specific class.
+4. Classification of Data types;
+	a. Built-in data types
+	b. User defined data types
+
+	Built-in data types			User defined types
+
+	1. None	- No value			1. Array
+	2. Numerics				2. Class
+		int
+		float
+		complex
+		bool
+	3. Sequences (Data Structures)
+		string
+		list
+		tuple
+		range
+		bytes
+		bytearray
+	4. Sets
+		Set
+		FrozenSet
+	5. Mappings ***
+		dict/dictionary
+
+1. From the above listed data types following data types are considered as fundamental data types
+2. All fundamental data types are immutable(Readonly).
+
+		int,	float, 	bool, 	str,	complex
+
+3. Mutable vs Immutable
+	Mutable (Read write): You can modify, add, or remove elements in-place without creating a new object.
+	Immutable (Read only): Once created, the value cannot be modified. Any "change" creates a new object in memory. 
+
+
+int (data type)
+
+1. It reserves memory of 28 bytes.
+2. It stores object (value/data) with -ve, +ve and 0.
+3. In Python 2 version long data type was separately provided later in Python 3 it is removed.
+4. In Python 3 int data type itself will store long values as well.
+5. For Integer Interning - CPython - Automatically interns a specific range of integers from -5 to 256.
+6. If object is more than 256 then python does not provide sharing of object.
+7. The max object size in python is 2^63-1. If object is with this max value then mathematical operations can be performed very fast.
+8. If object exceeds 2^63-1 then python internally provides number in the form of array, where mathematical operations are performed slow and degrades performance.
+
+Example 1:
+
+>>> a=33
+>>> type(a)
+<class 'int'>
+>>> a.__class__
+<class 'int'>
+>>> import sys
+>>> sys.getsizeof(a)
+28
+>>> sys.maxsize	
+9223372036854775807
+>>> b=9223372036854775807
+>>> type(b)
+<class 'int'>
+>>> c=7987987786876287612875687126587265872658127618728
+>>> type(c)
+<class 'int'>
+>>> print(a)
+33
+>>> print(b)
+9223372036854775807
+>>> print(c)
+7987987786876287612875687126587265872658127618728
+
+9. From Python 3.6, an integer object can be included with underscore as separator of digits.
+10. Multiple underscores can be provided separating by digits.
+11. Two or more underscores next to each other is not allowed.
+
+Example 2:
+
+>>> x=12_899_5			>>> a=25	>>> a=-5	>>> a=256	>>>a=257
+>>> y=1_2_89_95			>>> b=25	>>> b=-5	>>> b=256	>>>b=257
+>>> print(x, y)			>>> id(a)	>>> id(a)	>>> id(a)	>>>id(a)
+128995 128995			>>> id(b)	>>> id(b)	>>> id(b)	>>>id(b)
+				>>> a is b	>>> a is b	>>> a is b	>>>a is b 
+				True		True		True		False
+
+>>> z=55__23		SyntaxError
+
+12. Integer object in python can be represented in following forms;
+	a. Decimal form
+	b. Binary form
+	c. Octal form
+	d. Hexa decimal form
+
+    Note: Even though object is represented in the form of above listed forms still
+	  PVM (Python Virtual Machine) always returns result as integer.
+
+Decimal form (base-10)
+
+1. It is a default number system.
+2. It will allow to store digits between 0 to 9.
+
+Example 3:
+
+>>> a=83715
+>>> type(a)
+>>> print(a)
+
+Binary form (base-2)
+
+1. It will allow to store 0s and 1s.
+2. It is represented by 0b (or) 0B.
+
+Example 4:
+
+>>> x=0b1111
+>>> type(x)
+<class 'int'>
+>>> print(x)
+15
+>>> y=0B1010
+>>> type(y)
+<class 'int'>
+>>> print(y)
+10
+>>> 
+
+Octal form (base-8)
+
+1. It will allow to store digits from 0 to 7.
+2. It is represented by 0o (or) 0O
+
+Example 5:
+
+>>> x=0o123
+>>> type(x)
+<class 'int'>
+>>> print(x)
+83
+
+Hexa Decimal Form (base-16)
+
+1. It will allow to store digits from 0 to 15 of which 0 to 9 will be digits and 10 to 15 will be thru alphabets - a to f / A to F
+2. It is represented by 0x (or) 0X
+
+Example 6:
+
+>>> x=0x123
+>>> type(x)
+<class 'int'>
+>>> print(x)
+291
+>>> y=0x12f
+>>> type(y)
+<class 'int'>
+>>> print(y)
+303
+>>> z=0xFACE
+>>> type(z)
+<class 'int'>
+>>> print(z)
+64206
+
+Note:
+>>> i=0b10
+>>> j=0o10
+>>> k=0x10
+>>> print(i, j, k)
+2 8 16
+>>> res=0b10*0o10+0x10
+>>> print(res)
+32
+
+Base conversions using functions bin(), oct(), hex()
+
+bin()	converts decimal, octal and hexa decimal value to binary value.
+
+>>> bin(65)
+'0b1000001'
+>>> bin(15)
+'0b1111'
+>>> bin(0o12)
+'0b1010'
+>>> bin(0x12)
+'0b10010'
+
+oct()	converts decimal, binary and hexa decimal value to octal value.
+
+>>> oct(10)
+'0o12'
+>>> oct(128)		
+'0o200'
+>>> oct(0b1111)		
+'0o17'			
+>>> oct(0x12)		
+'0o22'			
+>>>
+
+hex()	converts decimal, binary and octal value to hexa decimal value.
+
+>>> hex(100)
+'0x64'
+>>> hex(0b111111)
+'0x3f'
+>>> hex(0o123)
+'0x53'
+
+float data type
+
+1. It reserves a memory of 24 bytes.
+2. It does not perform interning (sharing object).
+3. In order to provide big value using small memory then value can be represented in exponential format.
+4. In order to know min and max value which can be provided for float type;
+	sys module provides a variable called float_info
+	float_info variable contains 2 sub variables - min, max
+
+Example 1:
+
+>>> a=12.25
+>>> import sys
+>>> sys.getsizeof(a)
+24
+>>> b=12.25
+>>> id(a)
+>>> id(b)
+>>> a is b
+False
+>>> type(a)
+<class 'float'>
+>>> type(b)
+<class 'float'>
+>>> sys.float_info
+>>> sys.float_info.min
+>>> sys.float_info.max
+
+Example 2:
+
+>>> x=1.2e3
+>>> type(x)
+<class 'float'>
+>>> print(x)
+1200.0
+>>>
+
+bool data type
+
+1. It reserves memory of 28 bytes.
+2. It supports to store boolean value True/False.
+3. Internally boolean value is represented in the form of integer. Hence reserved with a memory of 28 bytes.
+4. Standard notation for True is 1 and False is 0.
+
+Example:
+
+>>> x=True
+>>> type(x)
+<class 'bool'>
+>>> id(x)
+140708198003632
+>>> y=True
+>>> type(y)
+<class 'bool'>
+>>> id(y)
+140708198003632
+>>> sys.getsizeof(x)
+28
+>>> z=False
+>>> x+y
+2
+>>> x-y
+0
+>>> x+z
+1
+>>> x-z
+1
+>>> z-x
+-1
+>>>
+
+str data type
+
+1. It reserves memory of 49 bytes.
+2. string is defined as collection of characters, which includes alphabets, digits, spaces and special characters.
+3. string in python can be represented with double quotes / single quotes.
+4. string in python is case sensitive.
+5. string in python with no spaces provides interning (sharing object).
+
+Example 1: string interning - refer to .png file 	(string_interning_1.png)
+
+>>> s1="shareef"
+>>> id(s1)
+2554040846976
+>>> s2="shareef"
+>>> id(s2)
+2554040846976
+>>> s1 is s2
+True
+>>> print(s1, s2)
+shareef shareef
+>>>
+
+6. string in python with spaces does not provide interning (no sharing object). 
+   It creates multiple strings which has same characters.
+
+Example 2: no interning to string object - refer to .png file (string_interning_2.png)
+
+>>> s1="ahmed shareef"
+>>> id(s1)
+2554040744496
+>>> s2="ahmed shareef"
+>>> id(s2)
+2554044739568
+>>> s1 is s2
+False
+>>> type(s1)
+<class 'str'>
+>>> type(s2)
+<class 'str'>
+>>> print(s1, s2)
+ahmed shareef ahmed shareef
+
+7. string with spaces can also be interned (sharing object) using intern() of sys module
+
+Example 3: string interning even if string has spaces - refer to .png file
+	   string_interning_3.png
+
+>>> s1="ahmed shareef"
+>>> id(s1)
+2554040744496
+>>> s2="ahmed shareef"
+>>> id(s2)
+2554044739568
+>>> import sys
+>>> s2=sys.intern(s1)
+>>> id(s2)
+2554040744496
+8. Inorder to create a string in multiple lines, every line should end with \
+     Internally string is stored still in single line
+Example 4:
+
+>>> s='Python is a language\
+...  developed by Guido Van Rossum\
+...  in the year 1989'
+>>> type(s)
+<class 'str'>
+>>> print(s)
+Python is a language developed by Guido Van Rossum in the year 1989
+>>>
+
+9. To create a documentation of a string, it should be enclosed in triple single/double quotes.
+10. Internally string is stored in multiple lines.
+
+Example 5:
+
+>>> s='''python is a language
+... developed in the year 1989
+... at CWI in Netherlands'''
+>>> type(s)
+<class 'str'>
+>>> print(s)
+python is a language
+developed in the year 1989
+at CWI in Netherlands
+
+complex data type
+
+1. It reserves a memory of 32 bytes.
+2. It represents data in the form;
+	real_part±imaginary_part j
+   	where j represents √-1
+3. real part can be integer, float, boolean, binary, octal and hexa decimal value.
+4. imaginary part can be integer and float.
+5. complex data individually can be accessed using 2 built-in variables;
+	real - access real part
+	imag - access imaginary part
+6. complex object cant be interned.
+
+Example 1:				Example 2:				Example 3:				Example 4:
+
+>>> a=19+21j			>>>x=1.4+81j			>>>y=21+4.3j			>>>a=True+4.5j
+>>> type(a)				>>>type(x)				>>>print(y)				>>>type(a)
+<class 'complex'>		<class 'complex'>		(21+4.3j)				<class 'complex'>
+>>> import sys			>>> print(x)										>>>print(a)
+>>> sys.getsizeof(a)		(1.4+81j)				>>>z=45-2.1j			(1+4.5j)
+32												>>>print(z)
+>>> print(a)										(45-2.1j)				>>>b=False+3.2j
+(19+21j)										>>>z.real				>>>print(b)
+>>> a.real										45						3.2j
+19.0											>>>z.imag
+>>> a.imag										-2.1
+21.0
+>>>
+
+Example 5:				Example 6:
+
+>>>x=0b1111+8.2j		>>>x=17*3j
+>>>print(x)				>>>type(x)
+(15+8.2j)				<class 'complex'>
+>>>y=0o123+7.2j		>>>print(x)
+>>>print(y)				51j
+(83+7.2j)
+>>>z=0x123+2.4j
+>>>print(z)
+(291+2.4j)
+
+conjugate() - This function can be used with complex number, where it converts the value from +ve to -ve and vice versa.
+
+Example 7:
+
+>>> a=2.4+3.1j
+>>> print(a)
+(2.4+3.1j)
+>>> b=a.conjugate()
+>>> type(b)
+<class 'complex'>
+>>> print(b)
+(2.4-3.1j)
+>>> c=b.conjugate()
+>>> type(x)
+<class 'complex'>
+>>> print(c)
+(2.4+3.1j)
+>>> id(a)
+2294012445360
+>>> id(c)
+2294012460432
+
+												Type casting / Data conversions
+
+1. It is a process of converting data stored with one type with that of other type.
+2. It is often called as type coersions.
+3. It is implemented in 2 ways;
+	a. Implicit type casting
+	b. Explicit type casting
+
+Implicit type casting
+1. It is a process of converting data from one type to other type automatically(implicit)
+2. It is under the control of PVM.
+
+Example 1:				Example 2:
+
+>>> x=18				>>> a=True
+>>> y=2.1				>>> b=17
+>>> z=x+y				>>> c=a+b
+>>> type(x)				>>> type(a)
+<class 'int'>				<class 'bool'>
+>>> type(y)				>>> type(b)
+<class 'float'>			<class 'int'>
+>>> type(z)				>>> type(c)
+<class 'float'>			<class 'int'>
+>>> print(x, y, z)			>>> print(a, b, c)
+
+Explicit type casting
+
+1. At this type casting, conversion process will happen thru functions.
+2. It is under the control of programmer.
+
+int()	-  converts any type to integer except string and complex objects.
+
+>>> int(23.44)		23
+>>> int(0b1111)		15
+>>> int(0o123)		83
+>>> int(0x123)		291
+>>> int(True)		1
+>>> int(False)		0
+>>> int('447')		447
+>>> int('28.22')		ValueError
+>>> int('hyd')		ValueError
+>>> int(19+2.1j)		TypeError
+
+float()	-   converts any type to float type except string and complex objects.
+
+>>> float(23)		23.0
+>>> float(0b1111)	15.0
+>>> float(0o123)	83.0
+>>> float(0x123)	291.0
+>>> float(True)		1.0
+>>> float(False)		0.0
+>>> float('447')		447.0
+>>> float('28.22')	28.22
+>>> float('hyd')		ValueError
+>>> float(19+2.1j)	TypeError
+
+bool()	-  converts any type to bool type
+
+>>> bool(23)		True	
+>>> bool(1)			True
+>>> bool(-189)		True
+>>> bool(0)			False
+>>> bool(0b1111)	True
+>>> bool(0o123)	True
+>>> bool(0x123)		True
+>>> bool('447')		True
+>>> bool('28.22')	True
+>>> bool('hyd')		True
+>>> bool(19+2.1j)	True
+
+str()	-   convert any type to string
+
+>>> str(18)			'18'
+>>> str(2.5)			'2.5'
+>>> str(0b1010)		'10'
+>>> str(0o123)		'83'
+>>> str(0x123)		'291'
+>>> str(True)		'True'
+>>> str(False)		'False'
+>>> str(19+2.1j)		'(19+2.1j)'
+
+
+complex(x)		converts any type to real part of complex type except string.
+complex(x, y)	converts any type to complex type except string.
+				x works for real (can be with any type)
+				y works of imaginary (can be with any type)
+
+>>> complex(18)					(18+0j)
+>>> complex(True)					(1+0j)
+>>> complex(False)					0j
+>>> complex(0b1111)				(15+0j)
+>>> complex(0o123)				(83+0j)
+>>> complex(0x123)					(291+0j)
+>>> complex(8.2)					(8.2+0j)
+>>> complex('hyd')					ValueError
+
+>>> complex(18, 2.5)				(18+2.5j)
+>>> complex(0b1111, 0b1010)		(15+10j)
+>>> complex(True, False)			(1+0j)
+>>> complex(False, True)			1j
+>>> complex(0b1000001, 0x123)		(65+291j)
+
+
+														Operators
+
+1. Arithmetic operators
+	+
+	-
+	*
+	/	division (extracts quotient)
+	%	modulus (extracts remainder)
+	//	floor division
+	**	exponentiation operator (power)
+
+2. Assignment operator		=
+3. Multi Assignment operators	+=, -=, *=, /=, %=, //=, **=
+4. Bitwise operators		&, |, ^(XOR - Exclusive OR)
+				<< (left shift)
+				>> (right shift)
+				~ (complement)
+5. Relational operators		>, <, >=, <=, == (equal to), != (not equal to)
+6. Concatination operators	+, +=	(strings)
+7. Replication operators		*, *=	(strings)
+8. Logical operators			and, or, not
+9. Special operators
+	Identity operators			is, is not
+	Membership operators		in, not in
+
+
+Arithmetic operators
+	An expr which is made up of arithmetic operators is called arithmetic expression
+	Expressions are evaluated based on following priority of operators;
+		Exponentiation operator		**
+		Brackets			()
+		Division, Multiplication		/, *
+		Addition, Subtraction		+, -
+
+Example 1:
+
+>>> x=10*5+3
+>>> print(x)
+53
+>>> y=10*(5+3)
+>>> print(y)
+80
+>>> z=(10+5)*3**2
+>>> print(z)
+135
+
+Example 2: Division operator  /
+
+	Python 2							Python 3
+
+Scenario 1:						
+	>>> a=5								>>> a=5
+	>>> b=2								>>> b=2
+	>>> c=a/b	int/int=int				>>> c=a/b	int/int=float
+	>>> print(c)							>>> print(c)
+	2									2.5
+	>>> type(a)
+	<class 'int'>
+	>>> type(b)
+	<class 'int'>
+	>>> type(c)
+	<class 'int'>
+
+Scenario 2:
+
+	>>> from __future__ import division
+	>>> a=5
+	>>> b=2
+	>>> c=a/b	int/int=float
+	>>> print(c)
+	2.5
+
+Example 3: Floor division  //	-	decrements the value to nearest integer
+									only if atleast one digit after decimal point is more than 0.
+									
+
+Scenario 1 - / operator
+
+>>> a=22				>>> x=-22
+>>> b=7					>>> y=7
+>>> c=a/b				>>> z=x/y
+>>> print(c)				>>> print(z)
+3.142857142857143		-3.142857142857143
+>>> type(c)				>>> type(z)
+<class 'float'>			<class 'float'>
+
+Scenario 2 - // operator
+
+>>> a=22				>>> x=-22
+>>> b=7					>>> y=7
+>>> c=a//b				>>> z=x//y
+>>> print(c)				>>> print(z)
+3						-4
+>>> type(c)				>>> type(z)
+<class 'int'>				<class 'int'>
+
+Modulus operator	%	extracts remainder
+
+>>> a=5%2			>>> b=9%3			>>> c=153%10		>>> d=12%15
+>>> print(a)			>>> print(b)			>>> print(c)			>>> print(d)
+1					0					3					12
+
+Multi Assignment operators	+=, -=, *=, /=, %=, //=, **=
+
+>>>a=17
+>>>a+=10       
+>>>print(a)
+27
+>>>a-=5
+>>>print(a)
+22
+>>>a%=11
+>>>print(a)
+0
+
+Bitwise operators	&, |, ^, <<, >>, ~
+	These operators provide bit-by-bit comparision and evaluation to produce result.
+
+>>> a=13
+>>> b=14
+>>> c=a&b
+>>> print(c)
+12
+>>> d=a|b
+>>> print(d)
+15
+>>> e=a^b
+>>> print(e)
+3
+
+>>> x=10
+>>> y=3
+>>> z=x<<y
+>>> print(z)
+80
+>>> r=x*2**y
+>>> print(r)
+80
+
+>>> x=10
+>>> y=3
+>>> z=x>>y
+>>> print(z)
+1
+>>> r=x/2**y
+>>> print(r)
+1.25
+>>> print(int(r))
+1
+
+complement operator	~
+	It is a unary operator since it works with only one operand.
+	It converts 0s to 1s and 1s to 0s.
+
+>>> x=25
+>>> y=~x
+>>> print(y)
+-26
+
+				Input statements in Python
+
+1. using command line arguments
+	a. thru argv variable of sys module
+	b. thru argparse library
+2. using input()
+3. using widgets in desktop applications
+	
+
+input thru command line argument using argv variable of sys module
+
+1. It is one way of providing input to python application.
+2. All the inputs from command line in application are stored in argv(argument vector) variable of sys module.
+3. argv is a list type variable. Hence all values are provided in square brackets.
+4. argv stores command line arguments in the form of strings including file name.
+5. Each value in argv is provided with unique index positions starts from 0 to n-1.
+6. To use command line arguments for performing operations they have to be type casted to relevant data types.
+7. The advantage of providing values thru command line arguments is to have different inputs in every execution of program.
+8. If command line arguments have spaces	 then they should be enclosed in double quotes.
+
+Example 1: Program to find the sum of two integer values?
+
+Create a folder thru explorer as Batch9am_21
+Start -> run -> cmd -> click ok
+C:\users\user> cd\
+C:\> cd Batch9am_21
+C:\Batch9am_21> notepad prog1.py
+import sys
+print(sys.argv)
+print(len(sys.argv))		
+a=int(sys.argv[1])
+b=int(sys.argv[2])
+c=a+b		
+print(c)
+
+C:\Batch9am_21> py prog1.py 28 19
+C:\Batch9am_21> py prog1.py 88 44
+C:\Batch9am_21> py prog1.py 155 98 27 45 10
+C:\Batch9am_21> py prog1.py 44		IndexError
+C:\Batch9am_21> py prog1.py 55 hyd	ValueError
+
+Example 2: Program to find sum of two float values?
+
+import sys
+print(sys.argv)
+print(len(sys.argv))
+a=float(sys.argv[1])
+b=float(sys.argv[2])
+c=a+b
+print(c)
+
+Example 3: Program to provide input from command line for empid, ename and salary. calculate annual salary and display all values for output?
+
+import sys
+print(sys.argv)
+print(len(sys.argv))
+empid=int(sys.argv[1])
+ename=sys.argv[2]
+salary=float(sys.argv[3])
+ann_sal=salary*12
+print("Employ Id",empid)
+print("Employ Name",ename)
+print("Employ Salary",salary)
+print("Annual Salary",ann_sal)
+
+C:\Batch9am_21>py prog3.py 27182 shareef 34750.22
+C:\Batch9am_21>py prog3.py 27182 ahmed shareef 34750.22		ValueError
+C:\Batch9am_21>py prog3.py 27182 "ahmed shareef" 29877.22
+
+				working with math module
+
+What is a module?
+	module is a python file, which is collection of variables, functions and classes.
+
+math module is a built-in module used to perform math operations.
+It need to be imported.
+
+Syntax 1: import module_name
+
+>>> import math
+>>> math.pi		by default displays 15 digits after decimal point.
+3.141592653589793
+
+>>> round(math.pi, 2)	
+3.14
+>>> round(math.pi, 3)
+3.142
+>>> round(math.pi, 7)
+3.1415927
+>>> round(math.pi, 5)
+3.14159
+
+>>> math.sqrt(144)
+
+>>> math.pow(2, 5)
+32.0
+>>> math.pow(18, 0)
+1.0
+>>>
+
+>>> math.factorial(5)
+120
+
+>>> math.remainder(5, 2)
+1.0
+>>> math.remainder(153, 10)
+3.0
+>>> math.remainder(9, 3)
+0.0
+>>> math.remainder(12, 18)		n1-n2 	12-18 = -6
+-6.0
+>>>
+
+>>> math.sin(30)							default in radians
+-0.9880316240928618
+>>> math.sin(30*math.pi/180)				converted radians to degrees, result to nearest value
+0.49999999999999994
+>>> round(math.sin(30*math.pi/180), 1)	 rounding nearest value will provide result
+0.5
+>>>
+
+Note: function used within the other function is called - function cascading.
+
+>>> math.ceil(123.000)		increments a given number to nearest integer based 
+123				on atleast one digit after decimal point is more than 0.
+
+>>> math.ceil(123.010)
+124
+>>> math.ceil(123.456)
+124
+
+>>> math.floor(123.000)		decrements a given number to nearest integer based
+123				on atleast one digit after decimal point is more than 0.
+>>> math.floor(123.010)
+123
+>>> math.floor(123.450)
+123
+>>> math.floor(-123.450)
+-124
+
+Syntax 2: importing a module with alias
+	  At a time only one alias can be provided with import statement.
+	  Multiple aliases can be provided to a single module in multiple imports.
+
+		import module_name as module_alias
+
+>>> import math as m				>>> import math as m,c 		Error
+>>> import math as c
+>>> m.pi
+3.141592653589793
+>>> m.sqrt(441)
+21.0
+>>> c.factorial(5)
+120
+>>>
+
+Syntax 3: importing required properties from a module.
+	  The advantage of this syntax is to access imported properties directly.
+
+	from module_name import variables,functions,classes / *
+
+>>> from math import factorial, pi, sqrt	>>> from math import *
+>>> factorial(5)				>>> factorial(5)
+120						120
+>>> pi						>>> pi
+3.141592653589793				3.141592653589793
+>>> sqrt(144)					>>> sqrt(144)
+12.0						12.0
+>>> ceil(123.010)	Error			>>> ceil(123.010)
+						124
+
+				IDLE tool/IDE
+
+1. IDLE - Integrated Development Learning Environment.
+2. This tool is provided by Python software with user friendly environment.
+3. It is a tool which provides GUI (Graphical User Interface) environment.
+4. It provides 2 modes to interact with python;
+	a. IDLE Shell		>>>
+	b. IDLE Script mode	- 	Editor 
+5. It supports syntax highlighting, auto completion thru intellisense window.
+6. It supports multiple files for scripting.
+7. It supports to debug the code in a step by step process.
+
+
+Shortcut keys
+
+ALT+P	Previous history
+ALT+N	Next history
+CTRL+C	Terminating the script
+CTRL+F6 Restart shell (creates a new environment for IDLE Shell)
+
+Difference between Run Modulel and Run Customized is;
+	"Run customized" (Shift+F5) is used if a python program is containing command line args.
+	"Run" (F5) module is used to run normal python programs.
+
+input() 
+1. It is another way to provide input to python application.
+2. It takes input from keyboard and by default returns as string.
+3. To store the data with respective types then type casting should be used.
+
+Example 1: Write a program to input 2 integer values. Find its sum?
+
+a=int(input("Enter 1st value : "))		a=input("Enter 1st value : ")
+b=int(input("Enter 2nd value : "))		b=input("Enter 2nd value : ")
+c=a+b						c=int(a)+int(b)
+print(c)					print(c)
+
+Example 2: Write a program to input 2 float values. Find its sum?
+
+a=float(input("Enter 1st value : "))
+b=float(input("Enter 2nd value : "))
+c=a+b
+print(c)
+
+Assignment operator
+
+Scenario 1: Assigning value/object/expr to a variable
+
+>>> a=28
+>>> b=True
+>>> print(a, b)
+28 True
+>>> c=int(input("Enter value : "))
+Enter value : 178
+>>> print(c)
+178
+
+Scenario 2: Assigning value/object/expr to multiple variables
+
+>>> x=y=z=155
+>>> print(x, y, z)
+155 155 155
+>>> i=j=k=int(input("Enter value : "))
+Enter value : 177
+>>> print(i, j, k)
+177 177 177
+
+Scenario 3: Assigning multiple values/objects/exprs to multiple variables
+
+>>> a, b, c=100, 200, 300
+>>> print(a, b, c)
+100 200 300
+
+>>> i, j, k=int(input("Enter i value : ")), int(input("Enter j value : ")), int(input("Enter k value : "))
+>>> print(i, j, k)
+
+Example 3: Write a program to input employ id, employ name, salary. Calculate annual salary.
+Display all values?
+
+empid=int(input("Enter Employ Id : "))
+ename=input("Enter Employ Name : ")
+salary=float(input("Enter Employ Salary : "))
+ann_sal=salary*12
+print("Employ Id :",empid)
+print("Employ Name :",ename)
+print("Employ Salary :",salary)
+print("Annual Salary :",ann_sal)
+
+
+print() using concatination operator (+)
+	+ as concatination operator works only for strings.
+	Inorder to concatinate string and other type then it should be converted to str
+
+print("Employ Id : "+str(empid))
+print("Employ Name : "+ename)
+print("Employ Salary :"+str(salary))
+print("Annual Salary : "+str(ann_sal))
+
+print() with end variable
+	string appended after the last value, default a newline.
+
+print("Employ Id :",empid,end=' ')
+print("Employ Name :",ename)
+print("Employ Salary :",salary,end=' ')
+print("Annual Salary :",ann_sal)
+
+Escape Characters
+1. These characters are preceeded by backslash \
+2. These characters provide their effect in output.
+3. Python supports to work with following escape characters;
+	\n	new line
+	\t	horizontal tab	(default skips 8 blank spaces)
+	\"	displays double quotes 
+	\'	displays single quotes
+	\r	carriage return
+	\f	form feed
+	\b	backspace
+	\a	alert
+
+print("Employ Id :",empid,end='\t')
+print("Employ \"Name\" :",ename)
+print("Employ Salary :",salary,end='\t')
+print("\'Annual\' Salary :",ann_sal)
+
+print() with sep variable
+	Default separator is space
+	Separator can be of user defined as well.
+
+print(empid,ename,salary,ann_sal)
+print(empid,ename,salary,ann_sal,sep=',')
+print(empid,ename,salary,ann_sal,sep=';')
+
+Format Specifiers
+1. These are preceeded by %
+2. These will work to display object in a formatted way.
+3. Depending on objects required format specifier is mentioned.
+4. Python supports to work with following format specifiers;
+	%i  (or)  %d	for integers
+	%f		for float - by default displays 6 digits after decimal point
+				  - To increase or decrease no. of digits after decimal
+				    point - %.nf
+	%s		for string
+
+print("Employ Id = %d \t Employ Name = %s"%(empid, ename))
+print("Employ Salary = %f \t Annual Salary = %f"%(salary, ann_sal))
+print("Employ Salary = %.2f \t Annual Salary = %.2f"%(salary, ann_sal))
+
+Note:
+1. By default float object is displayed with 15 digits after decimal point.
+2. %f will display float object with 6 digits after decimal point.
+3. %f will also round the object.
+4. %.2f will increase and decrease no. of digits after decimal point.
+
+import math
+
+print(math.pi)			3.141592653589793
+print("%f"%(math.pi))		3.141593
+print("%.2f"%(math.pi))		3.14
+
+5. %.*f		* makes no. of digits after decimal point as dynamic.
+
+import math
+
+n=int(input("Enter number of digits to display after decimal point : "))
+print("%.*f"%(n,math.pi))
+
+print() with place holders using format() string function
+
+	a. Default place holders 
+	b. Positional place holders 
+	c. Place holders with aliases 
+	d. Place holders with variables 
+
+Default place holders
+
+print("Employ Id = {} \t Employ Name = {}".format(empid,ename))
+print("Employ Salary = {} \t Annual Salary = {}".format(salary,ann_sal))
+
+Positional place holders - starts with 0 and ends with n-1
+
+print("Employ Id = {0} \t Employ Name = {1}".format(empid,ename))
+print("Employ Salary = {0} \t Annual Salary = {1}".format(salary,ann_sal))
+
+Place holders with aliases
+
+print("Employ Id = {eno} \t Employ Name = {en}".format(eno=empid,en=ename))
+print("Employ Salary = {pay} \t Annual Salary = {apay}".format(pay=salary,apay=ann_sal))
+
+Place holders with variables
+
+print(f"Employ Id = {empid} \t Employ Name = {ename}")
+print(f"Employ Salary = {salary} \t Annual Salary = {ann_sal}")
+
+Example 4: Write a program to input 2 integer values/objects. Swap them with and without using 3rd variable, with using ^ (XOR) operator, using single statement?
+
+Method 1: Without using 3rd variable
+
+a=int(input("Enter a value : "))  
+b=int(input("Enter b value : ")) 
+print("Before Swapping Values are")
+print(f"a = {a} b = {b}")
+a=a*b     	|	a=a+b
+b=a//b   	|	b=a-b
+a=a//b    	|	a=a-b
+print("After Swapping Values are")
+print(f"a = {a} b = {b}")
+
+Method 2: With using 3rd variable
+
+a=int(input("Enter a value : "))  
+b=int(input("Enter b value : "))  
+print("Before Swapping Values are")
+print(f"a = {a} b = {b}")
+t=a      
+a=b      
+b=t      
+print("After Swapping Values are")
+print(f"a = {a} b = {b}")
+
+Method 3: With using XOR operator
+
+a=int(input("Enter a value : "))  
+b=int(input("Enter b value : "))  
+print("Before Swapping Values are")
+print(f"a = {a} b = {b}")
+a=a^b
+b=a^b
+a=a^b
+print("After Swapping Values are")
+print(f"a = {a} b = {b}")
+
+Method 4: Using single statement
+
+a=int(input("Enter a value : "))  
+b=int(input("Enter b value : "))  
+print("Before Swapping Values are")
+print(f"a = {a} b = {b}")
+a,b = b, a
+print("After Swapping Values are")
+print(f"a = {a} b = {b}")
+
+Example 5: Write a program to input radius. Calculate area and perimeter of circle?
+
+Example 6: Write a program to input side. Calculate area and perimeter of square?
+
+Example 7: Newton’s Second Law of motion is expressed in the formula F = m × a where
+F is force, m is mass, and a is acceleration. Assume that the user knows the mass of an object and the force on that object but wants to obtain the object’s acceleration a. Write a program to Calculate the acceleration and display the result to the user.
+
+			Acceleration = force/mass
+
+Example 8: Write a program to calculate area of triangle?
+
+Example 9: Write a program to calculate perimeter of triangle?
+
+Example 10: Write a program to calculate area and perimeter of rectangle?
+
+Example 11: Write a program to input pcode, pname, qty and price. Calculate bill and gst on bill of 14%. Calculate net bill amount?
+	
+Example 12: Write a program to input studid, name, mm, pm, cm. Calculate for total and average marks?
+
+Example 13: Write a program to convert Celsius to Fahrenheit?
+			F = 9/5*C + 32
+
+Example 14: Write a program to convert Fahrenheit to Celsius?
+			C = 5/9*(F - 32)
+
+Comments
+
+1. Comments are useful information that provides reader about the code written in python application.
+2. It explains about logic in the source code.
+3. These are ignored by interpreter.
+4. These are created in 2 ways;
+	a. Single line comment 	-	represents with #
+	b. Multi line comment	-	represents with triple single/double quotes
+5. In IDLE tool;
+	Alt+3	will comment the line where cursor is available.
+	Alt+4	will uncomment the line where cursor is available.
+
+
+				Control Statements
+
+Classification of Control Statements
+
+Control Statements
+	Conditional Statements
+		Single Line Approach
+			Syntax 1 - if else
+			Syntax 2 - and or logical operators
+		Multiple Line Approach
+			if conditional statements
+				simple if
+				if-else
+				if-else-if
+				if-elif-else
+				nested if
+			match case statement
+	Iterative Statements / Looping Constructs
+		while loop
+		for loop
+
+Conditional Statements
+	Single Line Approach
+
+Syntax 1 - if else
+
+	variable = true_statement if condition else false_statement
+
+	true_statement and false_statement is must.
+
+Example 1: Program to input 2 values. Check whether they are equal or not?
+
+a=int(input("Enter a value : "))  
+b=int(input("Enter b value : "))  
+res="equal" if a==b else "not equal"
+print(res)
+
+Example 2: Program to input 2 values. Find the biggest or display both are equal?
+
+a=int(input("Enter a value : "))  
+b=int(input("Enter b value : "))  
+res="equal" if a==b else "a is big" if a>b else "b is big"
+print(res)
+
+Syntax 2 - and or operators
+
+	variable = condition [and true_statement or false_statement]
+
+	true and false statements are optional.
+	true and false statements when not specified then returns boolean value as o/p
+
+Example 1: Program to input 2 values. Check whether they are equal or not?
+
+a=int(input("Enter a value : "))  
+b=int(input("Enter b value : "))  
+res = a==b and "equal" or "not equal"
+#res = a==b and "equal"
+#res = a==b or "not equal"
+#res = a==b
+print(res)
+
+Example 2: Program to input 2 values. Find the biggest or display both are equal?
+
+a=int(input("Enter a value : "))  
+b=int(input("Enter b value : "))  
+res=a==b and "equal" or a>b and "a is big" or "b is big"
+print(res)
+
+				Indentation
+
+1. Block of code in other programming languages like c, c++, java, C#.NET, ...etc are created using { } (braces - compound statements)
+2. In python block of code is created thru indentation.
+3. In IDLE tool, indentation to block of code is automatic.
+4. In IDLE tool, indentation will be created by default of 4 spaces.
+5. In IDLE tool, to unblock a code then we use dedentation (backspace).
+
+if conditional statements
+
+simple if
+	if condition without else is called simple if conditional statement.
+
+Syntax:
+
+if condition:
+	statements
+
+Example 1: Program to demonstrate simple if conditional statement?
+
+n=int(input("Enter n value : "))
+if n==10:
+    print("Value is equal to 10")
+    print("Thanx")
+    print("Hello")
+print("Bye")
+
+Example 2: Write a program to input current date - cd, cm, cy
+	   input birth date - bd, bm, by.
+	   Calculate age of a person?
+
+cd=int(input("Enter current day : "))
+cm=int(input("Enter current month : "))
+cy=int(input("Enter current year : "))
+bd=int(input("Enter birth day : "))
+bm=int(input("Enter birth month : "))
+by=int(input("Enter birth year : "))
+
+if cd<bd:
+    cd=cd+30
+    cm=cm-1
+
+if cm<bm:
+    cm=cm+12
+    cy=cy-1
+
+rd=cd-bd
+rm=cm-bm
+ry=cy-by
+print("Age of a person is")
+print(f"years = {ry} months = {rm} days = {rd}")
+
+if-else conditional statement
+	if condition with else providing true and false blocks/statements.
+	based on condition any one block will provide execution.
+
+Syntax:
+
+if condition:
+	statements
+else:
+	statements
+
+Example 1: Program to demonstrate if-else conditional statement.
+
+n=int(input("Enter n value : "))
+if n==10:
+    print("value is equal to 10")
+    print("Thanx")
+else:
+    print("value is not equal to 10")
+    print("hello")
+print("Bye")
+
+Example 2: Program to input n value. Check whether a given number is even or odd?
+
+n=int(input("Enter n value : "))		import math
+if n%2==0:					n=int(input("Enter n value : "))
+    print(f"{n} is even")			if math.remainder(n, 2)==0:
+else:						    print(f"{n} is even")
+    print(f"{n} is odd")			else:
+					 	    print(f"{n} is odd")
+
+Program to input n value. Check whether a given number is even or odd without using modulus operator and remainder()?
+
+n=int(input("Enter n value : "))  
+x=int(n/2) 
+if x*2==n:
+    print("it is even")
+else:
+    print("it is odd")
+
+Example 3: Program to input n value. Check whether a given number has perfect square or not?
+
+import math
+
+n=int(input("Enter n value : "))  
+x=int(math.sqrt(n))
+if x*x==n:
+    print("It has perfect square")
+else:
+    print("It does not have perfect square")
+
+Example 4: Program to input year. Check whether a given year is leap year or not?
+
+import calendar as c				yr=int(input("Enter year : "))
+
+yr=int(input("Enter year : "))  		if (yr%4==0 and yr%100!=0) or yr%400==0:
+if c.isleap(yr):				    print(f"{yr} is leap year")
+    print(f"{yr} is leap year")			else:
+else:						    print(f"{yr} is not leap year")
+    print(f"{yr} is not leap year")
+
+
+Note:
+>>> import calendar
+>>> print(calendar.month(2024, 2))
+		(or)
+>>> calendar.prmonth(2024, 2)
+>>> print(calendar.calendar(2026))
+		(or)
+>>> calendar.prcal(2026)
+>>> calendar.prcal(2026, m=2)
+
+if-else-if conditional statement
+	if condition is followed by if conditions, when no condition is satisfied then provides the last false statement.
+
+Syntax 1: if-else-if				Syntax 2: if-elif-else
+
+if condition1:					if condition1:
+    statements					    	statements
+else:							elif condition2:
+    if condition2:				    		statements
+        statements					elif condition3:
+    else:					   			 statements
+        if condition3:				else:
+            statements				    statements
+        else:
+            statements
+
+Example 1: Write a program to input 2 values. Find the biggest or display both are equal?
+
+
+a=int(input("Enter a value : "))		a=int(input("Enter a value : "))
+b=int(input("Enter b value : "))		b=int(input("Enter b value : "))
+if a==b:								if a==b:
+    print("both are equal")		  	     	print("both are equal")
+else:								elif a>b:
+    if a>b:					     			print("a is big")
+         print("a is big")					else:
+    else:					     				print("b is big")
+	 print("b is big")
+
+
+Example 2: Write a program to input 3 values. Find the biggest or display 3 values are equal?
+
+a=int(input("Enter a value : "))
+b=int(input("Enter b value : "))
+c=int(input("Enter c value : "))
+if a==b==c:
+    print("all are equal")
+else:
+    if a>b and a>c:
+        print("a is big")
+    else:
+        if b>c:
+            print("b is big")
+        else:
+            print("c is big")
+
+Example 3: Write a program to input product code, product name, quantity and price.
+	   Calculate amount.
+	   Calculate gst with different percentages based on categories of amount.
+	   Calculate net bill amount.
+
+	   if amount>=5000 calculate gst of 18%
+	   if amount>=3000 and <5000 calculate gst of 14%
+	   if amount<3000 calculate gst of 8%
+
+Example 4: Write a program to input consumer id, current month reading, previous month reading. Calculate number of units consumed and then calculate bill amount based on different slab rates for an electricity bill.
+
+	no. of units are >=500	then  1.25
+	no. of units are >=300 and <500 then 1.00
+	no. of units are >=100 and <300 then 0.80
+	no. of units are <100 then 0.50
+
+Nested if conditional statement
+	if condition used within an if condition is called nested if conditional statement.
+
+Syntax:
+
+if condition:
+    statements
+    if condition:	Nested if
+        statements
+    else:
+	statements
+else:
+    statements
+
+Example: Write a program to input n value. Check whether a given number is even or odd but only for +ve numbers else display value is -ve?
+
+n=int(input("Enter n value : "))
+if n>0:
+    print("It is +ve")
+    if n%2==0:  # nested if
+        print("It is even")
+    else:
+        print("It is odd")
+else:
+    print("It is -ve")
+
+match case statement
+
+1. It is a process of grouping statements in the form of case blocks and execute them based on users choice.
+2. A case choice can be integer, float, string.
+3. When no choice gets match then default block is executed and it should be always at last.
+4. default block is optional.
+5. Multiple choices to a case block can be provided separating by |
+
+Syntax:
+
+match variable:
+     case integer/float/'string':
+	  statements
+     case integer/float/'string':
+	  statements
+     case integer/float/'string':
+	  statements
+     case _default:
+	  statements
+
+Example 1:
+
+n=int(input("Enter n value : "))
+match n:
+    case 1:
+        print('you entered 1')
+    case 2:
+        print('you entered 2')
+    case _default:
+        print('invalid choice')
+
+Example 2:
+
+n=float(input("Enter n value : "))
+match n:
+    case 1.3:
+        print('your entered 1.3')
+    case 2.8:
+        print('your entered 2.8')
+    case _default:
+        print('invalid choice')
+
+Example 3: 
+
+n=input("Enter text : ")
+match n:
+    case "Add":
+        print('your entered Add')
+    case "Mul":
+        print('your entered Mul')
+    case _default:
+        print('invalid choice')
+
+Example 4:
+
+w=input("Enter day name : ")
+match w:
+    case 'Mon'|'Tue'|'Wed'|'Thu'|'Fri':
+        print('It is a week day')
+    case 'Sat'|'Sun':
+        print('It is week end')
+    case _default:
+        print('Invalid day')
+
+
+			Iterative Statements / Looping Constructs
+Loop - Execution of one or more statements repeatedly refers to loop.
+
+Python supports to work with following looping constructs;
+1. while loop
+2. for loop
+
+while loop
+	This looping construct will execute one or more statements repeatedly based on the specified condition.
+
+Syntax:
+
+while condition:
+     statements
+
+Example 1: Program to demonstrate while looping construct?
+
+x=1					x=7			x=1
+
+while x<=5:				while x<=5:		while x<=5:
+    print(x)				    print(x)		    print(x,end=' ')
+    x=x+1	# x+=1			    x=x+1		    x=x+1
+print("Thanx")				print("Thanx")		print("Thanx")
+
+Output:					Output:			Output:
+1					  Thanx			   1  2  3  4  5  Thanx
+2
+3
+4
+5
+Thanx
+
+Example 2: Program to display n natural numbers?
+
+n=int(input("Enter n value : "))
+x=1
+
+while x<=n:
+    print(x, end=' ')
+    x=x+1
+print("\nThanx")
+
+Example 3: Program to display 1st n odd numbers?
+
+Example 4: Write a program to input n value. Display mathematical table of that number?
+
+n=int(input("Enter n value : "))
+x=1
+
+while x<=10:
+    print("%d * %d = %d"%(n, x, n*x))
+    x=x+1
+
+Example 5: Write a program to input n value. Display factors of that number?
+
+n=int(input("Enter n value : "))
+x=1
+
+while x<=n:
+    if n%x==0:
+        print("%d * %d = %d"%(x, n//x, n))
+    x=x+1
+
+Example 6: Write a program to input n value. Check whether a given number is perfect number or not?
+
+Perfect number - sum of factors of a given number excluding itself should be equal to
+		 resultant number.
+
+n = 8			n = 6			n = 28
+  = 1 + 2 + 4		  = 1 + 2 + 3 		  = 1 + 2 + 4 + 7 + 14
+  = 7			  = 6			  = 28
+
+not perfect number	perfect number		perfect number
+
+n=int(input("Enter n value : "))
+x=1
+s=0
+while x<n:
+    if n%x==0:
+        s=s+x
+    x=x+1
+
+if n==s:
+    print("It is perfect number")
+else:
+    print("It is not perfect number")
+
+Example 7: Write a program to input n value. Display n natural numbers along with sum of those numbers?
+
+n=int(input("Enter n value : "))
+x=1
+s=0
+while x<=n:
+    print(x,end=' ')
+    s=s+x
+    x=x+1
+
+print("\nsum of %d natural number is %d"%(n,s))
+
+Example 8: Write a program to input n value. Check whether a given number is prime number or not?
+
+n=int(input("Enter n value : "))
+
+x=2
+while x<n:
+    if n%x==0:
+        print("It is not a prime number")
+        break
+    x=x+1
+    
+
+if n==x:
+    print("It is prime number")
+
+
+break
+1. It is a keyword.
+2. It terminates loop.
+3. After terminating loop, statements after loop gets executed.
+
+Example 9: Write a program to input start and end values. Display prime numbers in that range?
+
+start=int(input("Enter start value : "))
+end=int(input("Enter end value : "))
+
+while start<=end:
+    x=2
+    while x<start:     # Nested while loop
+        if start%x==0:
+            break
+        x=x+1
+        
+
+    if start==x:
+        print(f"{start} is prime number")
+    start=start+1
+
+Example 10:  Write a program to input start and end values. Display prime numbers in that range ending with 3?
+
+start=int(input("Enter start value : "))
+end=int(input("Enter end value : "))
+
+while start<=end:
+    x=2
+    while x<start:     # Nested while loop
+        if start%x==0:
+            break
+        x=x+1
+        
+
+    if start==x and start%10==3:
+        print(f"{start} is prime number")
+    start=start+1
+
+
+Example 11: Write a program to input n value. Display 1st n prime numbers?
+
+n=int(input("Enter n value : "))
+
+i=1
+start=2
+while i<=n:
+    x=2
+    while x<start:     # Nested while loop
+        if start%x==0:
+            break
+        x=x+1
+
+    if start==x:
+        print(f"{start} is prime number")
+        i=i+1
+    start=start+1
+
+
+Example 12: Write a program to input n value. Check whether a given number is armstrong or not?
+
+Armstrong number: Sum of cubes of individual digits of a given number should be equal to resultant number.
+
+n = 123				n = 153			n = 370
+  = 3^3 + 2^3 + 1^3		  = 3^3 + 5^3 + 1^3	  = 0^3 + 7^3 + 3^3
+  = 27  + 8   + 1                 = 27  + 125 + 1         = 0   + 343 + 27
+  = 36				  = 153			  = 370
+not an armstrong number		armstrong number	armstrong number
+
+n=int(input("Enter n value : ")) 
+
+t=n 
+s=0
+while t>0:
+    r=t%10
+    s=s+r**3
+    t=int(t/10)
+
+if n==s:
+    print(f"{n} is armstrong number")
+else:
+    print(f"{n} is not armstrong number")
+
+Example 13: Write a program to input start and end values. Display armstrong numbers in that range?
+
+start=int(input("Enter start value : "))
+end=int(input("Enter end value : "))
+
+while start<=end:
+    t=start  
+    s=0
+    while t>0:
+        r=t%10
+        s=s+r**3
+        t=int(t/10)
+
+    if start==s:
+        print(f"{start} is armstrong number")
+
+    start=start+1
+
+Example 14: Write a program to input n value. Check whether a given number is strong number or not?
+
+Strong number: sum of factorial of individual digits should be equal to resultant number
+
+n = 123			n = 145
+  = 3! + 2! + 1!	  = 5! + 4! + 1!
+  = 6 + 2 + 1		  = 120 + 24 + 1
+  = 9			  = 145
+
+not an strong number	strong number
+
+
+Example 15: Write a program to input start and end values. Display strong numbers in that range?
+
+Example 16: Write a program to input n value. Display sum of individual digits of a given number?
+
+Example 17: Write a program to input n value. Display sum of individual digits of a given number and its sum till sum remains with single digit? (Attempt this program using single while loop)
+
+n=int(input("Enter n value : "))
+
+s=0
+while n>0:
+    r=n%10
+    s=s+r
+    n=int(n/10)
+    if n==0:
+        print("Sum is...",s)
+        if s<=9:
+            break
+        n=s
+        s=0
+
+
+Example 18: Write a program to input n value. Display reverse of that number?
+
+Example 19: Write a program to input n value. Check whether a given number is palindrome or not?
+
+Example 20: Write a program to input n value. Check whether a given number is harshad number or not?
+
+Harshad number : It is also called Niven number.
+	         			A number which is divisible by sum of digits of that number.
+	
+n = 18					n = 14
+s = 1+8 = 9				s = 1+4 = 5
+
+18%9 == 0 true			14%5 == 0  false
+harshad number		not an harshad number
+
+Example 21: Write a program to input n value. Check whether a given number is neon number or not?
+
+Neon number:Sum of individual digits of squared number should be equal to original number.
+
+Example:
+	n = 9									n = 4
+	square of 9 = 81							square of 4 = 16
+	sum of individual digits of 8+1 = 9		sum of individual digits of 1+6 = 7
+	
+	neon number							not neon number
+
+Example 22: Write a program to input n value. Find the sum of prime digits in a number?
+
+Example 23: Write a program to input n value. Count number of odd digits and even digits
+
+Example 24: Write a program to input binary value. Convert to decimal value without using base conversion function & type casting function?
+
+n=int(input("Enter n value : ")) 
+
+s=0
+i=0
+while n>0:
+    r=n%10    
+    s=s+2**i*r		# s=s+2**i*n%10
+    i=i+1
+    n=int(n/10)		# n=n//10
+
+print("Decimal value is...",s)
+
+Example 25: Write a program to input n value. Display frequency of digits in a given number?
+
+
+Infinite loop using while
+
+while True:
+    print("Welcome")
+    print("Hyd")
+
+
+Ctrl+C to terminate
+
+Example 26: Write a program to display fibonacci seriers?
+
+Output:
+	0
+	1
+	1
+	2
+	3
+	5
+	8
+	.....
+
+range data type
+
+1. It is immutable.
+2. It will allow to specify a range in different ways.
+3. Always upper bound in range works for n-1 times.
+
+range(n)
+
+1. It is specified by upper bound.
+2. By default starts from 0 to n-1 times.
+
+>>> x=range(5)
+>>> type(x)
+<class 'range'>
+>>> print(x)
+range(0, 5)
+
+range(n1, n2)
+	
+	n1 specifies customized lower bound
+	n2 specifies customized upper bound
+
+>>> y=range(10, 20)
+>>> type(y)
+<class 'range'>
+>>> print(y)
+range(10, 20)
+
+range(n1, n2, n3)					range(n2, n1, -n3)
+
+	n1 lower bound					n2 upper bound
+	n2 upper bound				n1 lower bound
+	n3 no. of digits to skip			-n3 reverses the range
+                                                            		and also skips no. of digits
+							    		in reverse
+>>> z=range(1, 10, 2)
+>>> type(z)
+<class 'range'>						>>> a=range(20, 10, -1)
+>>> print(z)							>>> type(a)
+range(1, 10, 2)						<class 'range'>
+									>>> print(a)
+									range(20, 10, -1)
+
+									>>> b=range(20, 10, -3)
+									>>> type(b)
+									<class 'range'>
+									>>> print(b)
+									range(20, 10, -3)
+
+for loop
+
+1. This looping construct executes one or more statements repeatedly based on given range
+2. In Python for looping construct can be specified by else block.
+3. else block will be executed only after coming out of for loop.
+
+Syntax:	
+	for variable in range(....):
+		statements
+	else:
+		statements
+
+4. for loop can be with and without variable.
+
+Example 1:
+
+for i in range(5):
+    print(i, end=' ')
+print()
+
+for i in range(10, 15):
+    print(i, end=' ')
+print()
+
+for i in range(1, 10, 2):
+    print(i, end=' ')
+print()
+
+for i in range(1, 10, 3):
+    print(i, end=' ')
+print()
+
+for i in range(5, 0, -1):
+    print(i, end=' ')
+print()
+
+for i in range(10, 0, -2):
+    print(i, end=' ')
+print()
+
+Output:
+
+0 1 2 3 4
+10 11 12 13 14
+1 3 5 7 9
+1 4 7
+5 4 3 2 1
+10 8 6 4 2
+
+Example 2: Write a program to input n value. Display sum of n natural numbers?
+
+n=int(input("Enter n value : "))
+s=0
+for i in range(1, n+1):
+    s=s+i
+else:
+    print("Sum is...",s)
+
+Example 3: Write a program to input n value. Display factorial of that number without using factorial() of math module?
+
+n=int(input("Enter n value : "))
+f=1
+for i in range(n, 1, -1):
+    f=f*i
+
+print(f"Factorial of {n} is {f}")
+
+Example 4: Write a program to input n value. Display mathematical table of that number?
+
+Example 5: Write a program to input n value. Display factors of that number?
+
+Example 6: Write a program to input n value. Check whether a given number is perfect number or not?
+
+Example 7: Write a program to input n value. Check whether a given number is prime or not?
+
+Example 8: Write a program to input n value. Check whether a given number is armstrong number or not?
+
+Nested for loop
+
+Example 1:
+
+for i in range(1, 4):
+    print('i =',i)
+    for j in range(1, 4):
+        print('\tj =',j, end='')
+    print()     
+
+Output:
+
+i = 1
+	j = 1 	j = 2	j = 3
+i = 2
+	j = 1 	j = 2	j = 3
+i = 3
+	j = 1 	j = 2	j = 3
+
+Example 2:
+
+for i in range(1, 4):
+    print('i =',i)
+    for j in range(3, 0, -1):
+        print('\tj =',j, end='')
+    print()
+        
+Output:
+
+i = 1
+	j = 3 	j = 2	j = 1
+i = 2
+	j = 3 	j = 2	j = 1
+i = 3
+	j = 3 	j = 2	j = 1
+   
+Example 3:
+
+for i in range(1, 4):
+    for j in range(1, 4):
+        if i==j:
+            print('i =',i,'j =',j)
+
+Output:
+
+i = 1 j = 1
+i = 2 j = 2 
+i = 3 j = 3    
+
+Example 4: 
+
+for i in range(1, 4):
+    for j in range(1, 4):
+        if i!=j:
+            print('i =',i,'j =',j)
+
+Output:
+
+i = 1 j = 2
+i = 1 j = 3
+i = 2 j = 1
+i = 2 j = 3
+i = 3 j = 1
+i = 3 j = 2
+
+Example 5:
+
+for i in range(1, 4):
+    for j in range(1, 4):
+        if i==j:
+           break	# terminates only nested loop, outer loop will be still working
+        print('i =',i,' j =',j)
+
+Output:
+
+i = 2 j = 1
+i = 3 j = 1
+i = 3 j = 2
+
+Example 6:
+
+for i in range(1, 4):
+    for j in range(1, 4):
+        if i==j:
+           break
+    print('i =',i,' j =',j)
+
+Output:
+
+i = 1 j = 1
+i = 2 j = 2
+i = 3 j = 3
+
+Example 7:
+
+for i in range(1, 4):
+    for j in range(1, 4):
+        if i==j:
+           continue
+        print('i =',i,' j =',j)
+
+Output:
+
+i = 1 j = 2
+i = 1 j = 3
+i = 2 j = 1
+i = 2 j = 3
+i = 3 j = 1
+i = 3 j = 2
+
+continue
+1. It is a keyword.
+2. It will continue the same loop in which it is specified without executing the statements written after it.
+
+
+															Patterns
+
+Pattern 1:
+
+1
+12
+123
+1234
+12345
+
+for i in range(1, 6):
+    for j in range(1, i+1):
+        print(j,end='')
+    print()
+	
+	(or)
+
+x=0
+for i in range(1, 6):
+    x=x*10+i
+    print(x)
+
+Pattern 2: 
+
+1
+22
+333
+4444
+55555
+
+
+Pattern 3:
+
+*
+**
+***
+****
+*****
+
+Method 1:
+
+Method 2:
+
+Pattern 4:
+
+12345
+1234
+123
+12
+1
+
+Pattern 5:
+
+55555
+4444
+333
+22
+1
+
+Pattern 6: Floyds Triangle
+
+1
+2 3
+4 5 6
+7 8 9 10
+
+k=1
+for i in range(1, 5):
+    for j in range(1, i+1):
+        print(k,end=' ')
+        k=k+1
+    print()
+
+Pattern 7: Slides Triangle
+
+1
+0 1
+1 0 1
+0 1 0 1
+1 0 1 0 1
+
+for i in range(5, 0, -1):
+    for j in range(i, 6):
+        print(j%2,end=' ')
+    print()
+Pattern 8: 
+
+12345
+23451
+34512
+45123
+51234
+12345
+
+
+for i in range(1, 7):
+    for j in range(i, 6):
+        print(j,end='')
+    for k in range(1, i):
+        print(k,end='')
+    print()
+
+Pattern 9:
+
+12345
+ 2345
+  345
+   45
+    5
+
+for i in range(1, 6):
+    print(' '*(i-1),end='')
+    for j in range(i, 6):
+        print(j,end='')
+    print()
+
+Pattern 10: pyramid of stars
+    *
+   * *
+  * * *
+ * * * *
+* * * * *
+
+for i in range(1, 6):
+    print(end=' '*(5-i))
+    for j in range(1, i+1):
+        print('* ',end='')
+    print()
+
+Pattern 11:
+
+    1 
+   121
+  12321
+ 1234321
+123454321
+
+for i in range(1, 6):
+    print(end=' '*(5-i))
+    for j in range(1, i):
+        print(j,end='')
+    for k in range(i, 0, -1):
+        print(k,end='')
+    print()
+
+Pattern 12:
+
+123454321
+ 1234321
+  12321
+   121
+    1
+
+for i in range(5, 0, -1):
+    print(end=' '*(5-i))
+    for j in range(1, i):
+        print(j,end='')
+    for k in range(i, 0, -1):
+        print(k,end='')
+    print()
+
+Pattern 13:
+
+    1 
+   121
+  12321
+ 1234321
+123454321
+ 1234321
+  12321
+   121
+    1
+
+Pattern 14:
+
+    1 
+   1 1
+  1   1
+ 1     1
+1       1
+ 1     1
+  1   1
+   1 1
+    1
+
+Pattern 15:
+
+123454321
+1234  4321
+123      321
+12          21
+1               1
+
+Pattern 16:
+
+1               1
+12          21
+123      321
+1234  4321
+123454321
+
+Pattern 17:
+
+123454321
+1234  4321
+123      321
+12          21
+1               1
+12          21
+123      321
+1234  4321
+123454321
+
+Pattern 18:
+
+8
+86
+864
+8642
+
+Pattern 19:
+
+# # # # # # #
+#                   #
+#                   #
+#                   #
+#                  #
+#                  #
+# # # # # # #
+
+Pattern 20:
+
+#######
+            #
+        #
+     #
+   #
+#
+#######
+
+Pattern 21: Pascal Triangle
+
+       1
+      1 1
+     1 2 1
+    1 3 3 1
+   1 4 6 4 1
+ 1 5 10 10 5 1
+
+from math import factorial
+
+n=int(input("Enter n value : "))
+for i in range(n):
+    print(end=' '*(n-i))
+    
+    for j in range(i+1):
+        v=factorial(i) // (factorial(j) * factorial(i-j))
+        print(v,end=' ')
+    print()
+
+Pattern 22:  chr() 	- returns char of a given unicode	>>> chr(97)
+                   			- unicodes for A to Z is 65 to 90		'a'
+                  			 - unicodes for a to z is 97 to 122		>>> chr(98)
+														'b'
+1
+b 2
+3 c 3
+d 4 d 4
+5 e 5 e 5
+f 6 f 6 f 6
+Python program execution process from source code to the output of a program
+
+		refer to .png file	
+
+
+Python Source Code (.py file): 
+	The process begins with the Python source code written by a developer and saved to a file with .py extension.
+
+Tokenization (also called Lexical Analysis)
+	In the standard CPython implementation, lexical analysis is performed by a component called the scanner or lexer.
+	Specifically, it is handled by the tokenizer (component) within the Python internal engine.
+	From Python 3.9 and later versions this process is integrated to PEG (Parsing Expression Grammer) Parser,  which combines the roles of the lexer and the parser for better efficiency.
+
+	Lexical & Syntax Analysis: The scanner breaks our code into tokens.
+
+	Tokens
+	1. A small logical unit of a program is called "Lexeme".
+	2. Collection of lexemes of a particular group is called "token".
+
+	Lexical Analysis: breaking the source code into "tokens" 
+
+			r = x + y
+
+		Lexemes in this expression are 	r, =, x, +, y	=	5 lexemes
+		Tokens  in the above expression are;
+			variables	-	r, x, y
+			operators	-	=, +
+
+		In Python application following tokens are used to make instructions;
+			a. Identifiers
+			b. Literals	(refers to constant)
+			c. Keywords
+			d. Operators
+
+Example:
+
+	C:\Batch9am_21> notepad test.py
+	a=10
+	b=20
+	c=a+b
+	print(c)
+
+	C:\Batch9am_21> python -m tokenize test.py
+
+Parser & AST (Syntax Check - AST): 
+ 	The Parser takes tokens from above step to build a Parse Tree and subsequently an Abstract Syntax Tree (AST).	
+	This step ensures the code is valid Python syntax.
+
+Example of AST:
+
+import ast
+p = int(input("Enter p value : "))
+code = "x = 10 + p"
+tree = ast.parse(code)
+print(ast.dump(tree, indent=4))
+print(f"value of p is...{p}")
+
+Output of AST:
+
+Enter p value : 12
+Module(
+    body=[
+        Assign(
+            targets=[
+                Name(id='x', ctx=Store())],
+            value=BinOp(
+                left=Constant(value=10),
+                op=Add(),
+                right=Name(id='p', ctx=Load())))],
+    type_ignores=[])
+value of p is...12
+value of p is...12
+
+Bytecode (.pyc file in __pycache__ folder): 
+
+	The AST is compiled into bytecode. 
+	Bytecode is a low-level, platform-independent representation of the source code. 
+	It is optional file, when source code is directly executed.
+	This bytecode is generated once and saved in a .pyc file within a __pycache__ directory for faster loading on subsequent runs. 
+
+Python Virtual Machine (Executes Bytecode): 
+	The Python Virtual Machine (PVM) is the runtime engine that executes the bytecode. 
+	The PVM acts as an interpreter, translating the bytecode instructions into machine-specific code (Native code).
+
+Output (Result on Screen): 
+	The final stage is the result of the PVM executing the instructions, which produces the program's output on the screen or performs the intended actions.
+
+
+				Sequences / Data Structures
+
+Strings
+
+1. String is a sequence.
+2. String is defined as collection of characters including spaces, digits and special characters.
+3. It reserves memory of 49 bytes.
+4. String with no spaces will share (intern) object.
+5. String with spaces will not share object.
+6. Inorder to share string which is containing a space then intern() of sys module should be used.
+7. String in python is represented in single/double quotes.
+8. String in python to create in multiple lines which is represented in single/double quotes then at end of every line \ should be provided.
+9. Inorder to create a string as document then it should be enclosed in triple single/double quotes.
+10. Every string internally is provided with index positions with +ve and -ve;
+	+ve index positions to access the string from left to right.
+	-ve index positions to access the string from right to left.
+
+	Internal representation of string in python - refer to .png file
+
+11. +Ve index positions always starts from 0 and ends with n-1.
+    -Ve index positions always starts from -1 and ends with -n.
+
+12. String in python can be accessed in 2 ways;
+	a. using index positions  -  it is not iterative.
+	b. Thru slicing		  -  it is iterative.
+
+13. +, += are the operators used for concatination.
+14. *, *= are the operators used for replication.
+
+Example 1:
+
+>>> s='computer'
+>>> id(s)
+2342011565232
+>>> type(s)
+<class 'str'>
+>>> print(s)
+computer
+
+Example 2: concatination and replication
+
+>>> t='software'		>>> s+='hardware'
+>>> s+t				>>> s
+'computersoftware'		'computerhardware'
+>>> s*3				>>> s*=2
+'computercomputercomputer'	>>> s
+>>> s+' '+t			'computerhardwarecomputerhardware'
+'computer software'
+
+Example 3: Membership operators		in and not in
+
+>>> s='computer'
+>>> print('p' in s)
+True
+>>> print('z' in s)
+False
+>>> print('put' in s)
+True
+>>> print('z' not in s)
+True
+
+Example 4: Write a program to input main string and input sub string. Check whether a given sub string exists in main string or not?
+
+ms=input("Enter main string : ")
+ss=input("Enter sub string : ")
+if ss in ms:
+    print("Substring found")
+else:
+    print("Substring not found")
+
+Example 5: Write a program to input a string. Access the string based on index positions?
+
+
+s=input("Enter any string : ")
+
+#Method 1 - using while loop
+ind=0
+n=len(s)
+while ind<n:
+    print(s[ind],end='')
+    ind=ind+1
+print()
+
+#Method 2 - using for loop
+
+for ind in range(n):
+    print(s[ind],end='')
+print()
+
+#Method 3 - accessing string char by char
+
+for ch in s:
+    print(ch,end='')
+print()
+
+#Method 4 - accessing string in reverse based on +ve index positions
+
+for ind in range(n-1, -1, -1):
+    print(s[ind],end='')
+print()
+
+#Method 5 - accessing string in reverse using -ve index positions
+
+for ind in range(-1, -n-1, -1):
+    print(s[ind],end='')
+print()
+
+#Method 6 - accessing string providing each characters +ve and -ve index positions
+
+for ind in range(n):
+    print(s[ind],'+ve index',ind,'-ve index',ind-n)
+
+Slicing
+
+1. It is iterative.
+2. It supports to access required string from a given string.
+3. It is represented with [ ]
+
+Syntax:	[start:stop:step]
+
+	start - specifies index position.
+	stop - specifies no. of characters (excluding index position)
+	step - decides no. of chars to skip and direction.
+
+Example 6:
+				 
+>>> s='naresh technologies'	
+>>> s[0:]						   
+'naresh technologies'
+>>> s[:6]
+'naresh'
+>>> s[7:]
+'technologies'
+>>> s[13:16]
+'log'
+>>> s[7:11]
+'tech'
+>>> s[1:4]
+'are'
+>>> s[::3]
+'ne cogs'
+>>> s[::-1]
+'seigolonhcet hseran'				
+>>> s[::-3]
+'sgoc en'
+>>> s[-5::-1]
+'olonhcet hseran'
+>>> s[-5:4:-1]
+'olonhcet h'
+>>> s[:-1]
+'naresh technologie'
+
+Example 7: Write a program to input a string. Check whether a given string is palindrome or not?
+
+s=input("Enter any string : ")
+r=s[::-1]
+if s==r:
+    print(f"{s} is palindrome")
+else:
+    print(f"{s} is not palindrome")
+
+Example 8: lstrip(), rstrip(), strip()
+
+	lstrip()	removes spaces from left side of a string
+	rstrip()	removes spaces from right side of a string
+	strip()		removes spaces from both sides of a string
+
+>>> s='     naresh tech'
+>>> s
+'     naresh tech'
+>>> s.lstrip()				>>> t=s.lstrip()
+'naresh tech'				>>> print(t)
+>>> x='naresh tech     '
+>>> x
+'naresh tech     '
+>>> x.rstrip()
+'naresh tech'
+>>> y='   naresh     '
+>>> y
+'   naresh     '
+>>> y.strip()
+'naresh'
+
+Example 9: lower(), upper(), title(), swapcase(), capitalize()
+
+	lower()	converts from upper case to lower case
+	upper()	converts from lower case to upper case
+	title()	converts every 1st char of a word to upper case
+	swapcase() converts lower to upper and upper to lower case
+	capitalize() converts 1st char of a word to upper case
+
+>>> s1='NARESH'
+>>> s2=s1.lower()
+>>> print(s2)
+naresh
+>>> s3=s2.upper()
+>>> print(s3)
+NARESH
+>>> s4='bharat heavy electricals limited'
+>>> s5=s4.title()
+>>> print(s5)
+Bharat Heavy Electricals Limited
+>>> s6=s4.capitalize()
+>>> print(s6)
+Bharat heavy electricals limited
+>>> s7='nArEsH'
+>>> s8=s7.swapcase()
+>>> print(s8)
+NaReSh
+
+Example 10: find(), index(), rfind(), rindex()
+
+	find(search,start,stop)			index(search, start, stop)
+
+>>> s='computer computes'
+>>> s.find('p')					>>> s.index('p')
+3						3
+>>> s.find('put')				>>> s.index('put')
+3						3
+>>> s.find('put',8)				>>> s.index('put',8)
+12						12
+>>> s.find('put',8,11)				>>> s.index('i')
+-1						ValueError
+>>> s.find('i')
+-1
+	Difference between find() and index() is,"if a given string does not exist in main string then find() returns -1 and index() returns ValueError".
+
+
+	rfind(search, start, stop)		rindex(search, start, stop)
+
+>>> s.rfind('put')				>>> s.rindex('put')			
+12						12
+
+Example 11:	count(search_string, start, stop)	
+
+>>> s='computer computes'
+>>> s.count('put')
+2
+>>> s.count('pet')
+0
+>>> s.count('put',8)
+1
+
+Example 12: 	isalnum(), isalpha(), isdigit(), isspace(), isidentifier(), islower(),
+		isupper(), isnumeric(), isascii(), isprintable(), istitle()
+
+isalnum()	returns True if a string as only alphabets, only digits and alpha numeric
+		else returns False.
+
+>>> s='naresh123'	>>>s='naresh'		>>> s='123'		>>>s='naresh.it'
+>>> s.isalnum()		>>>s.isalnum()		>>> s.isalnum()		>>>s.isalnum()
+True			True			True			>>>False
+
+isalpha()	returns True if a string contains only alphabets else returns False.
+
+>>> s='naresh'		>>> s='naresh123'
+>>> s.isalpha()		>>> s.isalpha()
+True			False
+
+isdigit()	returns True if a string contains only digits else returns False.
+
+>>> s='123'		>>> s='n123'
+>>> s.isdigit()		>>> s.isdigit()
+True			False
+
+isspace()	returns True if a string contains only spaces else returns False.
+
+>>> s=' '		>>> s='a'
+>>> s.isspace()		>>> s.isspace()
+True			False
+
+islower()	returns True if a string is in lower case else False.
+
+>>> s='naresh'
+>>> s.islower()
+True
+
+isupper()	returns True if a string is in upper case else False.
+
+>>> s='naresh'
+>>> s.isupper()
+False
+
+istitle()	returns if every words 1st char is in capital letter else False
+
+>>> s='Naresh Tech'
+>>> s.istitle()
+True
+
+isnumeric()	returns True if it is a numeric value else False.
+
+>>> s='12'
+>>> s.isnumeric()
+True
+>>> s='½'
+>>> s.isnumeric()
+True
+>>> s='12.22'
+>>> s.isnumeric()
+False
+
+isascii()	returns True if a string contains ascii codes else False.
+		ascii codes will range from 0 to 255.
+		unicodes will range from 0 to 65535.
+
+>>> s='computer'
+>>> s.isascii()
+True
+>>> s='software♠'
+>>> s.isascii()
+False
+
+isdecimal()	returns True if a string contains decimal form object else False.
+
+>>> s='197'
+>>> s.isdecimal()
+True
+>>> s='12.22'
+>>> s.isdecimal()
+False
+
+isprintable()	returns True if a string contains all printable characters else False.
+		escape chars like \n, \t, \r, \f, ...etc. are not printable characters.
+
+>>> s='computer software'
+>>> s.isprintable()
+True
+>>> s='computer\tsoftware'
+>>> s.isprintable()
+False
+
+Example 13: Program to check a given string with all above boolean related functions?
+
+s=input("Enter any string : ")
+
+if s.istitle():
+    print("string with title case")
+else:
+    if s.isalnum():
+        print("string is with alphabets or digits or both")
+        if s.isalpha():
+            print("Only alphabets")
+            if s.islower():
+                print("Only lower case")
+            if s.isupper():
+                print("Only upper case")
+        else:
+            if s.isdigit():
+                print("Only digits")
+    else:
+        if s.isspace():
+            print("Only spaces")
+        else:
+            print("Only special characters")
+
+
+Example 14: center(width, fill_char)
+	It displays a string with specified width including fill character on both sides of a string.
+
+>>> s='computer'
+>>> s.center(12,'*')
+'**computer**'
+>>> s.center(13,'*')
+'***computer**'
+
+Example 15: split()
+		It will split a single string into a list of multiple strings based on delimiting character.
+		delimiting char is a character on which string need to be split.
+		default delimiter is space.
+
+Scenario 1:
+
+>>> s1='bharat heavy electricals limited'
+>>> s2=s1.split()
+>>> type(s1)
+<class 'str'>
+>>> type(s2)
+<class 'list'>
+>>> print(s1)
+bharat heavy electricals limited
+>>> print(s2)
+['bharat', 'heavy', 'electricals', 'limited']
+>>> print(len(s2))
+4
+
+Scenario 2:
+
+>>> s1='bharat,heavy;electricals,limited'
+>>> s2=s1.split(';')
+>>> print(s2)
+['bharat,heavy', 'electricals,limited']
+>>> print(len(s2))
+2
+
+Scenario 3:
+
+>>> s1='bharat heavy electricals limited'
+>>> s2=s1.split('e')
+>>> print(s2)
+['bharat h','avy ','l','ctricals limit','d']
+>>> print(len(s2))
+5
+
+Example 16: join() it will join two or more strings with a separator of strings.
+
+>>> s=['16','06','2026']
+>>> ss='-'.join(s)
+>>> print(ss)
+
+Example 17: replace(old, new)	it will search for old string in a given string and
+				replaces all occurances with new string.
+
+>>> s1='computercomputes'
+>>> s2=s1.replace('ut','il')
+>>> print(s2)
+compilercompiles
+
+Example 18: casefold()	it is usually used to compare strings with case insensitive.
+			it is advanced of lower().
+
+>>> s1='naresh'
+>>> s2='NARESH'
+>>> s1==s2
+False
+>>> s1==s2.casefold()
+True
+>>> s1='Naresh'
+>>> s2='NARESH'
+>>> s1.casefold()==s2.casefold()
+True
+Example 19: startswith(), endswith()
+		These functions returns boolean value.
+		startswith() - if a given string starts with a user specified string
+			       then it returns True else returns False.
+	  	endswith()  - if a given string ends with a user specified string then
+			      it returns True else returns False.
+
+>>> s='computer'
+>>> s.startswith('com')
+True
+>>> s.startswith('hyd')
+False
+>>> s.endswith('ter')
+True
+>>> s.endswith('com')
+False
+
+Example 20: format()
+		It is used to display formatted output of different types of objects.
+		It works with place holders {}.
+		It can format integers (including decimal, binary, octal and hexa decimal), float, string.
+		Relevant formatting characters should be specified in {}
+		d for integers, f for float, s for string,
+		0:b for binary, 0:o for octal, 0:x for hexa decimal.
+
+>>> a=182
+>>> print("{}".format(a))
+182
+>>> print("{0}".format(a))
+182
+>>> print("{v}".format(v=a))
+182
+>>> print("{:d}".format(a))
+182
+>>> print("{:6d}".format(a))
+   182
+>>> print("{:06d}".format(a))
+000182
+>>> print("{0:b}".format(15))
+1111
+>>> print("{0:o}".format(123))
+173
+>>> print("{0:x}".format(123))
+7b
+
+>>> import math
+>>> print("{:f}".format(math.pi))
+3.141593
+>>> print("{:.2f}".format(math.pi))
+3.14
+>>> print("{:6.2f}".format(math.pi))
+  3.14
+>>> print("{:06.2f}".format(math.pi))
+003.14
+>>> print("{:.4}".format('naresh'))
+nare
+
+Example 21: chr() and ord() 
+		These functions are provided by builtins module, which is default module in python. It does not require import.
+		chr() - returns character of a given unicode
+		ord() - returns unicode of a given character
+
+>>> chr(65)
+'A'
+>>> chr(97)
+'a'
+>>> chr(48)
+'0'
+>>> chr(63)
+'?'
+>>> ord('A')
+65
+>>> ord('a')
+97
+>>> ord('0')
+48
+>>> ord('?')
+63
+
+Example 22: Write a program to input a string with alphanumeric value.
+	    Separate alphabets and digits into other string variables and display
+	    those objects?
+
+Enter any string : co7mpu49te2r1s
+Output:
+	s2 = computers
+	s3 = 74921
+
+s1=input("Enter any string with alpha numeric value : ")
+s2=''
+s3=''
+
+for ind in range(len(s1)):                  for ch in s1:
+    if s1[ind].isalpha():                       if ch.isalpha():
+        s2=s2+s1[ind]                               s2=s2+ch
+    else:                                       else:
+        if s1[ind].isdigit():                       if ch.isdigit():
+            s3=s3+s1[ind]                               s3=s3+ch
+
+print("Alphabets =",s2)
+print("Digits =",s3)
+
+Example 23: Write a program to input a string with alphanumeric value.
+	    Separate alphabets and digits into other string variables and display
+	    those objects (without using isalpha and isdigit functions)?
+		
+s1=input("Enter any string with alpha numeric value : ")
+s2=''
+s3=''
+
+for ind in range(len(s1)):                  
+    if s1[ind]>='a' and s1[ind]<='z':                       
+        s2=s2+s1[ind]                              
+    else:                                       
+        if s1[ind]>='0' and s1[ind]<='9':                       
+            s3=s3+s1[ind]                               
+
+print("Alphabets =",s2)
+print("Digits =",s3)
+
+Example 24: Write a program to input a string. Display reverse of a string without slicing? Check whether a string is palindrome or not?
+
+s1=input("Enter any string with alpha numeric value : ")
+s2=''
+
+for ind in range(len(s1)-1, -1, -1):
+    s2=s2+s1[ind]
+
+print("Reverse =",s2)
+if s1==s2:
+    print("It is palindrome")
+else:
+    print("It is not palindrome")
+
+Example 25: Write a program to input a string with spaces. Display acronym of a given string?
+
+	Enter any string : Bharat Heavy Electricals Limited
+	Output:
+		BHEL
+
+Example 26: Write a program to input a string with spaces. Display acronym of a given string with last word all characters?
+
+	Enter any string : Lal Bahadur Stadium
+	Output:
+		LB Stadium
+
+Example 27: Write a program to input a string. Display frequency of characters in a given string?
+	Enter any string : lalbahadurstadium
+	Output:
+		l - 2
+		a - 4
+		b - 1
+  		h - 1
+		d - 2
+		.....
+
+Example 28: Write a program to input a string with alpha numeric value and display following output?
+
+	Enter any string : x4y2z5a3
+	Output:
+		xxxxyyzzzzzaaa
+
+Example 29: Write a program to input a string with spaces. Display that word which has more number of characters in it?
+
+	Enter any string : sunday is a holiday
+	Output:
+		holiday - 7
+
+Example 30: Write a program to input a string with spaces. Display that word which has more number of vowels in it?
+
+	Enter any string : sunday is a holiday
+	Output:
+		holiday - 3
+
+Example 31: Write a program to input a string. Display unscramble words of a given string
+
+	Enter any string : com
+	Output:
+		com
+		cmo
+		ocm
+		omc
+		mco
+		moc
+
+Example 32: Write a program to input a string. Display following pattern?
+
+	Enter any string : computer
+	Output:
+		c
+		co
+		com
+		.....
+		computer
+
+Example 33: Write a program to input a string. Display following pattern?
+
+	Enter any string : computer
+	Output:
+		computer
+		compute
+		compu
+		....
+		c
+
+Example 34: Write a program to display following pattern?
+
+	Output
+		A
+		AB
+		ABC
+		ABCD
+		ABCDE
+		
+Example 35: Write a program to input string with spaces. Display reverse of every word in a string?
+	Enter any string : naresh tech kphb
+	Output:
+		hseran hcet bhpk
+List sequence
+
+1. It is a process of grouping individual entities into a single entity.
+2. Insertion order is preserved.
+3. Duplicates are allowed.
+4. Allows to store similar (homogenous) and dissimilar (heterogenous) objects.
+5. Every object is provided with +ve and -ve index positions;
+	+ve index will access list from left to right
+	-ve index will access list from right to left
+6. List can be accessed in 2 ways;
+	a. based on index positions.
+	b. thru slicing
+7. It is mutable (read write)
+8. It is represented thru []
+
+Example 1: Creating empty list - using [] and list()
+
+>>> lst=[]
+>>> type(lst)
+<class 'list'>
+>>> id(lst)
+2203499124032
+>>> print(lst)
+[]
+>>> lst=list()
+>>> type(lst)
+<class 'list'>
+>>> id(lst)
+2203499134336
+>>> print(lst)
+[]
+
+Note: list() can also be used as type casting function.
+
+Example 2: Creating a list using range()
+
+>>> lst=list(range(1, 10, 2))
+>>> type(lst)
+<class 'list'>
+>>> print(lst)
+[1, 3, 5, 7, 9]
+
+Example 3: Creating a list from string
+
+>>> s='software'
+>>> lst=list(s)
+>>> type(lst)
+<class 'list'>
+>>> print(lst)
+['s', 'o', 'f', 't', 'w', 'a', 'r', 'e']
+>>> print(len(lst))
+8
+
+Example 4: Creating a list with dissimilar objects
+
+>>> lst=[12.22, True, 167, 'Python', 7.22, False]
+>>> print(lst)
+[12.22, True, 167, 'Python', 7.22, False]
+
+Example 5: Accessing a list using index positions
+
+lst=[12.22, True, 167, 'Python', 7.22, False]
+
+# Method 1 - using while loop
+
+n=len(lst)
+ind=0
+while ind<n:
+    print(lst[ind],end=' ')
+    ind=ind+1
+print()
+
+# Method 2 - using for loop
+
+for ind in range(n):
+    print(lst[ind], end=' ')
+print()
+
+# Method 3 - accessing objects
+
+for obj in lst:
+    print(obj,end=' ')
+print()
+
+# Method 4 - accessing list using +ve index in reverse order
+
+for ind in range(n-1, -1, -1):
+    print(lst[ind],end=' ')
+print()
+
+# Method 5 - accessing list using -ve index
+
+for ind in range(-1, -n-1, -1):
+    print(lst[ind],end=' ')
+print()
+
+# Method 6 - accessing object in a list with their +ve and -ve index positions
+
+for ind in range(n):
+    print(lst[ind],'+ve index is',ind,'-ve index is',ind-n)
+
+Example 6: Accessing list thru slicing
+
+>>> lst=[12.22, True, 167, 'Python', 7.22, False]
+>>> lst[1:]
+[True, 167, 'Python', 7.22, False]
+>>> lst[:3]
+[12.22, True, 167]
+>>> lst[2:5]
+[167, 'Python', 7.22]
+>>> lst[::2]
+[12.22, 167, 7.22]
+>>> lst[::-1]
+[False, 7.22, 'Python', 167, True, 12.22]
+
+Example 7: append(), insert(), remove() and pop()
+
+	append()	adds object always at the end of list.
+	insert()		will insert a new object at required index position
+	remove()	deletes specific object from list (if exists else ValueError)
+	pop()		deletes objects in LIFO (if exists else IndexError)
+				based on index position.
+				deletes in LIFO when index position is not specified.
+>>> lst=[]
+>>> lst.append(17)
+>>> lst.append(25)
+>>> lst.append(14)
+>>> lst.insert(1, 55)
+>>> print(lst)
+[17, 55, 25, 14]
+>>> lst.remove(25)
+>>> print(lst)
+[17, 55, 14]
+>>> lst.pop(1)
+55
+>>> print(lst)
+[17, 14]
+>>> lst.pop()
+14
+>>> print(lst)
+[17]
+>>> lst.clear()		# deletes all objects in a list
+>>> print(lst)
+[]
+
+Example 8: count() and index()
+
+>>> lst=[19, 10, 34, 78, 10, 34, 10, 23, 10]
+>>> lst.count(10)
+4
+>>> lst.count(34)
+2
+>>> lst.count(99)
+0
+>>> lst.index(10)
+1
+>>> lst.index(10, 2)
+4
+
+Example 9: extend()	-  will add multiple objects thru iterable (iterative object)
+
+>>> lst1=[23, 18, 14, 62]
+>>> lst2=[55, 33]
+>>> lst1.extend(lst2)
+>>> print(lst1)
+[23, 18, 14, 62, 55, 33]
+>>> s='computer'
+>>> lst1.extend(s)
+>>> print(lst1)
+[23, 18, 14, 62, 55, 33, 'c', 'o', 'm', 'p', 'u', 't', 'e', 'r']
+>>> x=77
+>>> lst1.extend(x)	TypeError - int object is not iterable
+
+Example 10: reverse()	-  it will reverse a list in place.
+
+>>> lst=[29, 14, 72, 10, 42, 26]
+>>> print(lst)
+[29, 14, 72, 10, 42, 26]
+>>> lst.reverse()
+>>> print(lst)
+[26, 42, 10, 72, 14, 29]
+
+Example 11: sort()			by default arranged in ascending order in place
+	    sort(reverse=True)	it will arrange in descending order in place
+
+>>> lst=[29, 14, 72, 10, 42, 26]	>>> lst=[29, 10, True, 12.22, 44, 1.5, False]
+>>> lst.sort()					>>> lst.sort()	
+>>> print(lst)					>>> print(lst)
+[10, 14, 26, 29, 42, 72]			[False, True, 1.5, 10, 12.22, 29, 44]
+>>> lst.sort(reverse=True)
+>>> print(lst)
+[72, 42, 29, 26, 14, 10]
+
+
+Example 12: Reference copy and Shallow copy 
+Reference Copy
+
+1. At this concept, reference of original list is copied to another list variable.
+2. The other variable, which is holding reference becomes alias to original list.
+3. Any changes are made by any list variable it will reflect for both.
+
+Working of reference copy 	-	refer to .png file
+
+Shallow Copy
+
+1. At this concept, a copy of original list is created with same data but with different reference.
+2. It is created using copy() or using slicing.
+3. Any changes are made thru one list variable will not reflect into another list.
+
+Working of shallow copy		-	refer to .png file
+
+
+Example 13: Write a program to create empty list. Input n value to store number of objects into list. Input objects into list. Display the list?
+
+lst=[]    # lst=list()
+n=int(input("Enter n value to store number of objects into list : "))
+
+for ind in range(n):
+    obj=int(input("Enter object for list : "))
+    lst.append(obj)
+
+
+print("Data from list")
+for ind in range(n):
+    print(lst[ind],end=' ')
+print()
+
+Example 14: Write a program to create empty list. Input n value to store number of 
+objects into list. Input objects into list. Arrange the objects of list in ascending order using bubble sort technique. Display sorted list?
+
+Bubble Sort
+
+1. It is often called as adjacent sort or exchange sort or sinking sort.
+2. It will compare adjacent objects, until the least or the biggest object is not bubbled up (depending on order type)
+3. It will compare objects thru passes.
+4. At each pass it will discard one object from comparision.
+5. At n-1th pass it will produce sorted list.
+		
+Given objects are :  28, 19, 43, 38, 25, 12			
+
+Pass-0
+
+28, 19, 43, 38, 25, 12	(28>19) T
+19, 28, 43, 38, 25, 12	(28>43) F
+19, 28, 43, 38, 25, 12	(43>38) T
+19, 28, 38, 43, 25, 12  (43>25) T
+19, 28, 38, 25, 43, 12	(43>12) T
+19, 28, 38, 25, 12, 43
+
+Pass-1
+
+19, 28, 38, 25, 12, 43	(19>28) F
+19, 28, 38, 25, 12, 43	(28>38) F
+19, 28, 38, 25, 12, 43	(38>25) T
+19, 28, 25, 38, 12, 43	(38>12) T
+19, 28, 25, 12, 38, 43
+
+Pass-2
+
+19, 28, 25, 12, 38, 43	(19>28) F
+19, 28, 25, 12, 38, 43	(28>25) T
+19, 25, 28, 12, 38, 43	(28>12) T
+19, 25, 12, 28, 38, 43
+
+Pass-3
+
+19, 25, 12, 28, 38, 43	(19>25) F
+19, 25, 12, 28, 38, 43	(25>12) T
+19, 12, 25, 28, 38, 43
+
+Pass-4
+
+19, 12, 25, 28, 38, 43	(19>12) T
+12, 19, 25, 28, 38, 43	Finally sorted objects are produced
+
+lst=[]    # lst=list()
+n=int(input("Enter n value to store number of objects into list : "))
+
+for ind in range(n):
+    obj=int(input("Enter object for list : "))
+    lst.append(obj)
+
+for p in range(n-1):
+    for a in range(n-p-1):
+        if lst[a]>lst[a+1]:
+            temp=lst[a]
+            lst[a]=lst[a+1]
+            lst[a+1]=temp
+
+print("Sorted list")
+for ind in range(n):
+    print(lst[ind],end=' ')
+print()
+
+
+Example 15: Write a program to create empty list. Input n value to store number of 
+objects into list. Input objects into list. Find sum and mean of objects in a list?
+
+Example 16: Write a program to create empty list. Input n value to store number of 
+objects into list. Input objects into list. Find the biggest and smallest object in the list?
+
+Example 17: Write a program to create empty list. Input n value to store number of 
+objects into list. Input objects into list. Input object to search using linear search technique. If found display position of that object else display object not found?
+
+Example 18: Write a program to create empty list. Input n value to store number of 
+objects into list. Input objects into list. Display frequency of each object of a list?
+
+Example 19: Write a program to create empty list. Input n value to store number of 
+objects into list. Input objects into list. Separate duplicate and unique objects into 2 other lists?
+
+Nested List
+
+1. A list which is created within the other list is called nested list.
+2. It provides objects in rows and columns (matrix format).
+3. Each row can have discrete columns.
+4. A nested list can be accessed by rows or by individual objects.
+
+Example 1:
+
+>>> lst1=[19, 15, 27]
+>>> lst2=[10, 20, 30, 40]
+>>> nlst=[lst1, lst2]
+>>> print(nlst)
+[[19, 15, 27], [10, 20, 30, 40]]
+
+	(or)
+
+>>> lst=[
+...       [27, 38],
+...       [10, 20, 30]
+...     ]
+>>> id(lst)
+1807632992192
+>>> id(lst[0])
+1807632993152
+>>> id(lst[1])
+1807617167744
+>>> len(lst)
+2
+>>> len(lst[0])
+2
+>>> len(lst[1])
+3
+>>> id(lst[0][0])
+140736102657272
+>>> id(lst[0][1])
+140736102657624
+>>> id(lst[1][0])
+140736102656728
+>>> id(lst[1][1])
+140736102657048
+>>> id(lst[1][2])
+140736102657368
+
+Accessing rows from nested list
+
+>>> for r in range(len(lst)):
+...     print(lst[r])
+... 
+...     
+[27, 38]
+[10, 20, 30]
+
+Accessing individual objects of nested list
+
+>>> for r in range(len(lst)):
+...     for c in range(len(lst[r])):
+...         print(lst[r][c],end=' ')
+...     print()
+... 
+...     
+27 38 
+10 20 30 
+
+
+		Working with shallow copy and Deep Copy using copy module
+
+1. copy module need to be imported.
+2. copy module provides following functions;
+	a. copy()	-	implements shallow copy
+	b. deepcopy()	-	implements deep copy
+
+copy()
+1. Using this copy(), it implements shallow copy, where reference of original nested list is copied into another nested list variable.
+2. The other nested list becomes alias for original list.
+3. Any changes are made thru original nested list variable or thru another nested list variable will reflect in both.
+
+Working of shallow copy 	-	refer to .png file
+
+deepcopy()
+1. Using this function of copy module is to implement deep copy.
+2. At deep copy, it will clone(copy) the nested list of objects with different references for cloned memory.
+3. Any changes are made in original nested list will not reflect in the cloned memory of nested list and vice versa.
+
+Working of deep copy		-	refer to .png file
+
+
+Write a program to create empty list for nested list. Input number of rows and number of columns for nested list. Create empty list to store objects into it for columns and then add that list to nested list. Find the trace of a matrix by checking the validation.
+
+
+Tuple sequence / Data Structure:
+Concatinating and comparing list objects
+
+>>> lst1=[23, 12, 24]
+>>> lst2=[10, 20, 30]
+>>> lst3=lst1+lst2
+>>> print(lst1)
+[23, 12, 24]
+>>> print(lst2)
+[10, 20, 30]
+>>> print(lst3)
+[23, 12, 24, 10, 20, 30]
+>>> lst1==lst2
+False
+>>> lst4=[23, 12, 24]
+>>> lst1==lst4
+True
+>>> lst1>lst2
+True
+>>> lst1<lst2
+False
+>>> lst2<lst1
+True
+
+Tuple sequence / Data Structure
+
+1. It is a process of grouping individual entities into a single entity.
+2. Insertion order is preserved.
+3. Duplicates are allowed.
+4. It is immutable so it does not allow to perform operations on tuple.
+5. In order to perform operations in tuple then we have to convert to list and after performing operations back again it should be converted to tuple.
+6. Tuple can be accessed with index position and also with slicing.
+7. Supports to store similar and disimilar type objects.
+8. It is represented by ()
+
+Example 1:
+
+>>> t=()
+>>> type(t)
+<class 'tuple'>
+>>> print(t)
+()
+>>> t=tuple()
+>>> type(t)
+<class 'tuple'>
+>>> print(t)
+()
+
+Example 2: Indirectly performing operations over tuple 
+
+>>> t=(12, 28, 15, 30, 17)
+>>> type(t)
+<class 'tuple'>
+>>> print(t)
+(12, 28, 15, 30, 17)
+>>> lst=list(t)           	Converting tuple to list
+>>> print(lst)
+[12, 28, 15, 30, 17]
+>>> lst.append(15)
+>>> lst.insert(1, 77)
+>>> print(lst)
+[12, 77, 28, 15, 30, 17, 15]
+>>> t=tuple(lst)		Converting list to tuple
+>>> print(t)
+(12, 77, 28, 15, 30, 17, 15)
+
+slicing
+>>> t[1:5]
+(77, 28, 15, 30)
+>>> t[::2]
+(12, 28, 30, 15)
+>>> t[::-1]
+(15, 17, 30, 15, 28, 77, 12)
+
+Example 3: 
+
+>>> t=(10, True, 27, 'Python', 15.2)
+>>> type(t)
+<class 'tuple'>
+>>> for ind in range(len(t)):
+...     print(t[ind],end=' ')
+... 
+...     
+10 True 27 Python 15.2 
+
+Example 4: Packing and Unpacking objects
+
+Packing - creating individual objects then packing to single entity (tuple)
+
+>>> a=77
+>>> b=13
+>>> c=29
+>>> d=10
+>>> t=a, b, c, d
+>>> type(t)
+<class 'tuple'>
+>>> print(t)
+(77, 13, 29, 10)
+
+Unpacking - From single entity separating to individual objects
+
+>>> x, y, z, n=t
+>>> print(x, y, z, n)
+77 13 29 10
+
+Differences between list and tuple sequence
+
+		list					tuple
+
+1. It is represented by []			1. It is represented by ()
+2. It is mutable				2. It is immutable
+3. supports to perform operations directly	3. supports to perform operations
+						   indirectly.
+set sequence / data structure
+
+1. It is a process of grouping individual objects into single entity of unique objects.
+2. Insertion order is not preserved.
+3. Duplicates are not allowed.
+4. It is mutable.
+5. It is represented with {} atleast one object in it (otherwise it becomes dictionary)
+6. It will support to store similar and dissimilar objects.
+7. It will not allow to index and slice tuple objects.
+
+Example 1:
+
+>>> s1={18, 43, 15, 22, 15, 43, 29}
+>>> type(s1)
+<class 'set'>
+>>> print(s1)
+{18, 22, 43, 29, 15}
+
+Example 2: add(), remove(), discard(), pop(), update(), clear() functions
+
+	add()		adds one object into set
+	discard()	removes object from set 
+	remove()	removes object from set if exists else returns KeyError
+	pop()		removes object from left to right. if empty leads to error.
+	clear()		removes all objects from set.
+	update()	adds multiple objects into existing set in place.
+
+>>> s1={19, 48, 13, 20, 48, 19, 37}
+>>> type(s1)
+<class 'set'>
+>>> print(s1)
+{48, 19, 20, 37, 13}
+
+>>> s1.add(40)
+>>> print(s1)
+{48, 19, 20, 37, 40, 13}
+
+>>> s1.remove(20)
+>>> print(s1)
+{48, 19, 37, 40, 13}
+>>> s1.remove(55)		KeyError (55 does not exist in set)
+
+>>> s1.discard(37)
+>>> print(s1)
+{48, 19, 40, 13}
+>>> s1.discard(55)		55 does not exist but still no error
+
+>>> s2={16, 33, 20}
+>>> s1.update(s2)
+>>> print(s1)
+{48, 16, 33, 19, 20, 40, 13}
+>>> s3='hyd'
+>>> s1.update(s3)
+>>> print(s1)
+{'y', 13, 16, 19, 20, 33, 'd', 40, 'h', 48}
+
+>>> s1.pop()
+'y'
+
+Example 3: union()    it will join the objects from 2 sets excluding duplicates
+		      it is also implemented by |
+
+intersection()	      it will extract common objects from 2 sets.
+		      it is also implemented by &
+
+difference()	      returns objects from set1 after subtracting the objects of set2
+		      from set1.
+		      it is implemented by -
+
+symmetric_difference()	extracts unique from 2 sets.
+			it is also implemented by ^
+
+difference_update()	objects from set1 are removed that are matched with objects of 					set2 and stores resultant set in place(set1) (which means a new 				set is not created for resultant set)
+
+>>> s1={76, 13, 20, 15}
+>>> s2={28, 76, 38, 20}
+>>> s3=s1.union(s2)
+>>> print(s3)
+{38, 76, 13, 15, 20, 28}
+>>> s1|s2
+{38, 76, 13, 15, 20, 28}
+
+>>> s1.intersection(s2)
+{20, 76}
+>>> s1&s2
+{20, 76}
+
+>>> s1.difference(s2)				s3=s1.difference(s2)
+{13, 15}					print(s3)
+>>> s1-s2					{13, 15}
+{13, 15}					
+
+>>> s1.symmetric_difference(s2)
+{38, 28, 13, 15}
+>>> s1^s2
+{38, 28, 13, 15}
+
+>>> s1.difference_update(s2)			
+>>> print(s1)
+{13, 15}
+
+Example 4: isdisjoint(), issubset(), issuperset()
+
+isdisjoint() - It will check whether sets are containing common objects or not.
+	       Returns True if sets are not containing common objects else returns False
+
+>>> s1={19, 23, 12, 15}
+>>> s2={78, 43, 18, 32}
+>>> s3={12, 55}
+>>> s1.isdisjoint(s2)
+True
+>>> s1.isdisjoint(s3)
+False
+
+issubset() - It will check whether all objects of one set are containing in another set  (A<=B>	     or not.
+	     If set-A all objects are containing in set-B then returns True else False.
+
+>>> s1={23, 19}
+>>> s2={34, 23, 76, 19}
+>>> s1.issubset(s2)
+True
+
+issuperset() - It will check whether all objects of one set are containing in another 
+  (B>=A)       set or not.
+	       If set-B all objects are contaning in set-A then returns True else False.
+
+>>> s1={23, 19}
+>>> s2={34, 23, 76, 19}
+>>> s2.issuperset(s1)
+True
+
+Frozenset sequence
+
+1. It is similar to set sequence being differed at one point i.e. set is mutable and frozenset is immutable.
+2. set will support to perform manipulations over objects whereas frozenset will not.
+3. frozenset will support to perform operations like union, intersection, difference, symmetric_difference, isdisjoint, issubset, issuperset
+4. It is created thru function - frozenset()
+
+>>> s1={19, 23, 12, 15}
+>>> fs=frozenset(s1)
+>>> type(s1)
+<class 'set'>
+>>> type(fs)
+<class 'frozenset'>
+>>> print(fs)
+frozenset({19, 12, 23, 15})
+
+
+bytes sequence
+
+1. This sequence will create objects as members of array.
+2. byte objects should be in a range of 0 to 255. If objects exceeding 255 will lead to ValueError.
+3. It is immutable.
+4. bytes sequence cant be accessed directly rather it should be thru index positions.
+5. It can be created using list, tuple, string, set,....etc.
+6. When bytes sequence is created using string then it should be preceeded by b
+
+Example 1: bytes created from list
+
+>>> lst=[28, 15, 39, 12]
+>>> b=bytes(lst)
+>>> type(b)
+<class 'bytes'>
+>>> print(b)
+b"\x1c\x0f'\x0c"
+>>> print(b[1])
+15
+>>> print(len(b))
+4
+>>> for ind in range(len(b)):
+...     print(b[ind],end=' ')
+... 
+...     
+28 15 39 12 
+>>> b[1]=66		TypeError - Cant modify since it is immutable
+
+Example 2: bytes created from string
+
+>>> s='computer'
+>>> b=bytes(s)		leads to error - since string is considered with unicode chars
+			and unicodes range is 0 to 65535
+
+>>> s=b'computer'
+>>> b=bytes(s)		it creates bytes since string now uses ascii codes and it 
+>>> type(b)		ranges from 0 to 255.
+<class 'bytes'>
+>>> for ind in range(len(b)):
+...     print(b[ind],end=' ')
+... 
+...     
+99 111 109 112 117 116 101 114 
+>>> for ind in range(len(b)):
+...     print(chr(b[ind]), end=' ')
+... 
+...     
+c o m p u t e r 
+
+Example 3: creating empty bytes sequence with min object of bytes as 0
+
+>>> n=7
+>>> b=bytes(n)
+>>> type(b)
+<class 'bytes'>
+>>> len(b)
+7
+>>> for ind in range(len(b)):
+...     print(b[ind],end=' ')
+... 
+...     
+0 0 0 0 0 0 0 
+
+
+bytearray sequence
+
+1. It is similar to bytes sequence being differed at one point i.e. bytes is immutable and bytearray is mutable.
+2. bytearray objects should be in a range of 0 to 255. If objects exceeding 255 will lead to ValueError.
+3. It is mutable.
+4. bytearray sequence cant be accessed directly rather it should be thru index positions.
+5. It can be created using list, tuple, string, set,....etc.
+6. When bytearray sequence is created using string then it should be preceeded by b
+
+Example 1: 
+
+>>> lst=[34, 18, 41, 27]
+>>> ba=bytearray(lst)
+>>> type(ba)
+<class 'bytearray'>
+>>> len(ba)
+4
+>>> for ind in range(len(ba)):
+...     print(ba[ind],end=' ')
+... 
+...     
+34 18 41 27 
+>>> ba[1]=77
+>>> for ind in range(len(ba)):
+...     print(ba[ind],end=' ')
+... 
+...     
+34 77 41 27 
+
+Example 2: 
+
+>>> s=b'hyd'
+>>> ba=bytearray(s)
+>>> for ind in range(len(ba)):
+	print(chr(ba[ind]),end=' ')
+
+h y d
+
+
+dictionary data structure
+
+1. It represents data structure in a different way compared to list, tuple, set.
+2. It represents data in the form of key, value pairs.
+3. It is mutable.
+4. It is represented by {} 
+5. It can be created even thru a conversion function called dict()
+6. Keys cant be duplicated whereas values can be duplicated.
+7. Keys and values can be similar and dissimilar types.
+8. No indexing and no slicing.
+
+
+Example 1: 
+
+>>> d={}
+>>> type(d)
+<class 'dict'>
+>>> print(d)
+{}
+
+	(or)
+
+>>> d=dict()
+>>> type(d)
+<class 'dict'>
+>>> print(d)
+{}
+
+Example 2: 
+
+>>> d={1:'one',2:'two',3:'three',4:'four'}
+>>> type(d)
+<class 'dict'>
+>>> print(d)
+{1: 'one', 2: 'two', 3: 'three', 4: 'four'}
+
+Example 3: 
+
+>>> d1={1:'one',2:'two',3:'one',2:'four',5:'five'}
+>>> type(d1)
+<class 'dict'>
+>>> print(d1)
+{1: 'one', 2: 'four', 3: 'one', 5: 'five'}
+
