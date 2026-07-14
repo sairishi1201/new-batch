@@ -4329,4 +4329,2498 @@ Example 3:
 <class 'dict'>
 >>> print(d1)
 {1: 'one', 2: 'four', 3: 'one', 5: 'five'}
+Example 4: different types of keys and values
 
+>>> d={18:1.2,'Python':100,23.22:True}
+>>> type(d)
+<class 'dict'>
+>>> print(d)
+{18: 1.2, 'Python': 100, 23.22: True}
+>>> d[23.22]
+True
+>>> d['Python']
+100
+>>> d.clear()
+>>> print(d)
+{}
+>>> del d
+>>> print(d)	NameError - since dictionary d is already deleted
+
+Example 5: 
+
+>>> d={1:'one',2:'two',3:'three',4:'four'}
+>>> type(d)
+<class 'dict'>
+>>> d.keys()
+dict_keys([1, 2, 3, 4])
+>>> d.values()
+dict_values(['one', 'two', 'three', 'four'])
+>>> d.items()
+dict_items([(1, 'one'), (2, 'two'), (3, 'three'), (4, 'four')])
+>>> for k in d.keys():
+...     print(k)
+1
+2
+3
+4
+>>> for v in d.values():
+...     print(v)
+one
+two
+three
+four
+>>> for k, v in d.items():
+...     print(k,'->',v)
+1 -> one
+2 -> two
+3 -> three
+4 -> four
+>>> 
+
+Example 6: 
+
+>>> d1={1:'one',2:'two',3:'three',4:'four'}
+>>> d2={5:'five',6:'six'}
+>>> d1.update(d2)
+>>> print(d1)
+{1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six'}
+
+Example 7: get()
+		extracts the value of specified key.
+		if specified key does not exist it will ignore that key.
+		The key which does not exist can be provided with default value.
+
+>>> d1.get(3)
+'three'
+>>> d1.get(7)	# key does not exist
+>>> d1.get(7,'seven')   # providing default value for a key
+'seven'
+>>> print(d1)
+{1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six'}
+
+	popitem()
+		returns key, value of dictionary, which ever is last inserted.
+		it also deletes that key, value pair.
+
+>>> d1.popitem()
+(6, 'six')
+>>> print(d1)
+{1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five'}
+
+	pop(key)
+		returns value of the specified key (if exists) else returns KeyError
+
+>>> d1.pop(3)
+'three'
+>>> print(d1)
+{1: 'one', 2: 'two', 4: 'four', 5: 'five'}
+>>> d1.pop(8)	KeyError
+
+	setdefault(key, value)
+		it is to access the value of specified key (if exists)
+		if specified key does not exist then can be provided with default value
+		and that key, value will be added to dictionary.
+
+>>> d1.setdefault(4)
+'four'
+>>> d1.setdefault(6,'six')
+'six'
+>>> print(d1)
+{1: 'one', 2: 'two', 4: 'four', 5: 'five', 6: 'six'}
+
+Example 8: fromkeys()
+		it creates a new dictionary with keys and provides default values.
+		Later each key can also be provided with respective values.
+
+>>> keys=['a','b','c']
+>>> d=dict()
+>>> d.fromkeys(keys)				>>> d.fromkeys(keys, 0)
+{'a': None, 'b': None, 'c': None}		{'a': 0, 'b': 0, 'c': 0}	
+>>> d['a']=18
+>>> d['b']=66
+>>> d['c']=23
+>>> print(d)
+{'a': 18, 'b': 66, 'c': 23}
+
+Example 9: dictionary with a key of multiple values
+
+>>> d={'enames':['smith','allen','martin'],
+...    'jobs':['clerk','salesman','manager'],
+...    'salaries':[3400,2800,1700]
+...    }
+>>> print(d['enames'])
+['smith', 'allen', 'martin']
+>>> print(d['jobs'])
+['clerk', 'salesman', 'manager']
+>>> print(d['salaries'])
+[3400, 2800, 1700]
+>>> for k in d.keys():
+...     print(k)
+... 
+enames
+jobs
+salaries
+>>> for k in d.keys():
+...     print(k)
+...     for v in d[k]:
+...         print('\t',v,end='')
+...     print()
+... 
+enames
+	 smith	 allen	 martin
+jobs
+	 clerk	 salesman	 manager
+salaries
+	 3400	 2800	 1700
+
+Example 10: Nested Dictionary
+
+>>> d={
+...     'empid':1001,
+...     'ename':'Shareef',
+...     'job':'Faculty',
+...     'company':{
+...                 'cname':'renintech',
+...                 'location':'jhills',
+...                 'city':'cyberabad',
+...                 'state':'telangana'
+...               }
+...     }
+>>> d['empid']
+1001
+>>> d['company']
+{'cname': 'renintech', 'location': 'jhills', 'city': 'cyberabad', 'state': 'telangana'}
+>>> d['company']['city']
+'cyberabad'
+
+Access nested dictionary using for loop
+
+Example 11:
+
+>>> d={
+...     2024:{'qtr1':1700,'qtr2':2300,'qtr3':1500,'qtr4':2900},
+...     2025:{'qtr1':1900,'qtr2':1000,'qtr3':9000,'qtr4':1400}
+...     }
+>>> d[2024]
+{'qrt1': 1700, 'qtr2': 2300, 'qtr3': 1500, 'qtr4': 2900}
+>>> d[2024]['qtr3']
+1500
+
+Access the above example with for loop
+
+Example 12:
+
+>>> d={1:'one',True:'five'}
+>>> type(d)
+<class 'dict'>
+>>> print(d)
+{1: 'five'}
+
+Example 13: Write a program to create a list of objects dynamically. separate even numbers and odd numbers and store them in dictionary with key as evens and even values, key as odds and odd values?
+
+
+eval()
+	this function will take multiple values or expressions as input from a user.
+	when multiple inputs are provided they should be enclosed in a required sequence
+
+Example:
+
+lst=eval(input("Enter objects : "))
+print(lst)
+
+Output 1:
+Enter objects : [18, 23, 19, 31, 15, 33, 19, 23, 19]
+[18, 23, 19, 31, 15, 33, 19, 23, 19]
+
+Output 2:
+Enter objects : [10+5*4, (10+5)*4, 12*12, 5/2, 18%3, 2**5]
+[30, 60, 144, 2.5, 0, 32]
+
+Example 14: Write a program to create a dictionary with key and value pairs. 
+	    create another dictionary by interchanging keys to values and values to keys?
+
+
+			Comprehensions (one-liner for loops)
+
+1. for loop can be compressed into a single line expression is called comprehension.
+2. A comprehension can be applied on following concepts;
+	a. list comprehension
+	b. set comprehension
+	c. dictionary comprehension
+	d. generator comprehension
+3. Each comprehension is similar to one another.
+
+List Comprehension
+
+1. In python we can create a list comprehension to shorten for loop.
+2. loop, condition, action all can be specified in a single line of expression.
+3. The result of a list comprehension is always a new list.
+4. condition in list comprehension depends on requirement of application.
+
+Syntax:		variable = [action for loop if condition]
+
+Example 1: Create a list of objects with +ve and -ve. Extract +ve objects into another list. Display extracted list.
+
+	Expanded form							Compressed form (comprehension)
+
+lst1=[29, -16, 31, 44, -12, 10, -22]				lst1=[29, -16, 31, 44, -12, 10, -22]
+lst2=[]										lst2=[n for n in lst1 if n>0]
+											print(lst2)
+for n in lst1:
+    if n>0:
+        lst2.append(n)
+
+print(lst2)
+
+Example 2: Write a program to input a string. Extract consonents in a given string into another variable?
+
+s=input("Enter any string : ")  
+rs=[ch for ch in s if ch not in 'aeiou']
+print(rs)
+
+Example 3: 
+
+	Expanded form					Compressed form (comprehension)
+
+	lst=[]							lst=[i+j for i in 'abc' for j in 'def']
+	for i in 'abc':					print(lst)
+    		for j in 'def':
+        		lst.append(i+j)
+
+	print(lst)
+
+Example 4: Create a list of 3 strings. Convert each string to upper case along with its length?
+
+lst1=['python','hll','language']
+lst2=[(w.upper(), len(w)) for w in lst1]
+print(lst2)
+
+Example 5: Create 2 lists of 3 objects each. Multiply objects of 2 lists producing a new list?
+
+lst1=[7, 4, 2]
+lst2=[3, 5, 8]
+lst3=[i*j for i in lst1 for j in lst2]
+print(lst3)
+
+Set Comprehension
+
+1. It is similar to list comprehension but representation will be thru set of objects.
+2. It is created thru {}
+
+Example:
+
+s1={19, -23, 12, 88, -10, 32}
+s2=set()
+s2={n for n in s1 if n>0}
+print(s2)
+print(type(s2))
+
+Dictionary Comprehension
+
+1. Python supports to create a comprehention for dictionary.
+2. It also works similar to list comprehension.
+
+Example 1: Create a list of objects. Convert those objects into dictionary with key, value pairs but only for even numbers. (key will be integer and value will be string)
+
+lst=[23, 14, 19, 11, 34]
+d=dict()
+d={n:str(n) for n in lst if n%2==0}
+print(d)
+print(type(d))
+
+Example 2: Create a dictionary with key, value pairs. Square each value of a dictionary by creating another dictionary?
+
+d1={'a':8,'b':5,'c':3,'d':9,'e':6}
+d2={k:v*v for k,v in d1.items()}
+print(d2)
+print(type(d2))
+1
+100%
+				iterables and iterators:
+
+1. Iterable object implements a special method __iter__()
+2. It returns iterator object and that object then can be used with loop to access iterable.
+3. It also provides a special method called __next__() to access the next object of iterable.
+
+Example 1:
+
+>>> lst=[12, 34, 19, 15]
+>>> dir(lst)
+	
+	It provides __iter__() in the list of variables, classes and methods.
+	If this method is found then it is iterable object else not.
+
+>>> n=178
+>>> dir(n)
+	It does not provide __iter__() in the list, which means it is not iterable object
+
+Example 2:
+
+>>> lst=[12, 34, 19, 15]
+>>> ito=lst.__iter__()
+>>> type(lst)
+<class 'list'>
+>>> type(ito)
+<class 'list_iterator'>
+>>> print(ito)
+>>> ito.__next__()
+12
+>>> ito.__next__()
+34
+>>> ito.__next__()
+19
+>>> ito.__next__()
+15
+>>> ito.__next__()
+StopIteration
+
+Example 3: Accessing list using iterator object thru for loop
+
+>>> lst=[12, 34, 19, 15]
+>>> ito=lst.__iter__()
+>>> for obj in ito:
+...     print(obj)
+   
+12
+34
+19
+15
+
+					Functions
+
+1. When group of statements need to be executed together then they can be enclosed in function
+					(or)
+   Function is defined as, "self contained program, which returns one or more values and may not return value as well".
+
+2. Advantages of Functions;
+	a. Reusability  -  writing code once and using it for any number of times.
+	b. Readability  -  a large application program can get split into small blocks
+			   which enhances readability of code.
+	c. Error detection and modification will be quite easy.
+
+3. Classification of functions;
+	a. Built-in functions	-	provided by software thru various modules;
+		input(), exit(), help(), eval(), print(), round(), bin(), oct(), hex()
+		int(), float(), bool(), .....etc.
+	b. User defined functions  - 	created by developer or user.
+
+4. Components of User defined functions;
+	1. Function body/definition
+	2. Function call
+
+5. Function definition is created in python using def keyword, which contains block of code for execution.
+
+6. Function call is to execute the code written in definition.
+
+7. Functions in python can be created with and without parameters.
+
+Syntax: Function body/Definition
+
+
+	def func_name([parameters]):
+		''' document '''
+		statements
+
+Syntax: Function call
+
+	variable = func_name([arguments])
+
+Example 1:
+
+def show():  # Function definition/body
+    print("Welcome to functions")
+    print("2nd line of show function")
+    print("Last line of show function")
+
+
+show() # Function call	
+show() # Function call
+show() # Function call
+
+	(OR)
+
+for i in range(3):
+	show()
+
+8. Function can be called for execution for any number of times.
+9. In Python functions always work with bottom-up approach.
+10. A Function which calls other functions for execution is called "calling function".
+    A function which has been called by other functions is called "called function".
+11. After executing all the statements(instructions) of a function control automatically returns back to respective calling function.
+
+Local variable
+1. A variable which is created inside a function and as parameter in function.
+2. Scope of local variable is, it works within that block only.
+3. Variable is deleted whenever control comes out of that function.
+
+What is an argument?
+
+1. Variables that are specified at function call is called argument.
+2. arguments can be variables, literals and math expressions.
+3. arguments are needed when local variables of calling function to be used at called function.
+4. arguments specified at function call are called - sending/original/actual arguments.
+
+What is a parameter?
+
+1. variables that are specified at function definition(body) is called parameter.
+2. parameters can be only variables.
+3. parameters specified at function body are called - receiving/formal parameters
+
+Categories of arguments and parameters
+
+1. required/input/positional arguments
+2. default parameters (optional parameters)
+3. named arguments
+4. variable length parameters
+
+1. required/input/positional arguments
+   For every parameter specified at function body requires one argument at function call.
+   If number of arguments at function call are less or excess leads to error.
+   No. of arguments at function call should and must match no. of parameters at function body.
+
+Example 2: 
+
+def display(i, j, k): # Called Function
+    print("Sum of",i,"and",j,"is",k)
+
+def calc(x, y):  # Calling and Called Function # receiving (or) formal parameters
+    z=x+y
+    display(x, y, z)
+    print("Returned to calc func")
+
+
+def get_data():  # Calling function
+    a=int(input("Enter a value : "))
+    b=int(input("Enter b value : "))
+    calc(a, b) # sending (or) original (or) actual arguments
+    print("Returned to get data func")
+
+get_data()
+print("Thank you")
+
+Example 3: Write a program to input n value in one function and display mathematical table of that number thru another function?
+
+def math_table(n):  
+    for i in range(1, 11):
+        print(f"{n} * {i} = {n*i}")
+
+def get_data():  
+    n=int(input("Enter n value : "))
+    math_table(n)
+    display()
+
+get_data()
+print("Thank you")
+
+
+return
+1. It is a keyword.
+2. It can return one or more references from called function to calling function.
+3. It terminates function.
+4. It can return variables, literals and math expressions.
+5. When return returns multiple references then they can be stored in called function either in multiple variables or in single variable. If single variable then by default it becomes tuple variable.
+
+Example 4:
+
+def calc(x, y):
+    z=x+y
+    return z
+
+def get_data():  
+    a=int(input("Enter a value : "))
+    b=int(input("Enter b value : "))
+    res=calc(a, b)
+    print("sum of two values is",res)
+    #print("Sum of two values is",calc(a, b))   Function cascading
+
+get_data()
+print("Thank you" )
+
+Example 5: Function returning multiple values
+
+def calc(x, y):
+    z=x+y
+    i=x-y
+    j=x*y
+    k=x/y
+    return z, i, j, k
+
+def get_data():  								def get_data():
+    a=int(input("Enter a value : "))		     		a=int(input("Enter a value : "))
+    b=int(input("Enter b value : "))		     		b=int(input("Enter b value : "))
+    s,d,p,q=calc(a, b)				     				res=calc(a, b)
+    print("Sum is...",s)			     				print(type(res)) # <class 'tuple'>
+    print("Difference is...",d)			     			print(res)
+    print("Product is...",p)
+    print("Quotient is...",q)
+
+get_data()
+print("Thank you")
+
+
+default parameters
+
+1. At function body parameters can be provided with value directly and those parameters are called default parameters.
+2. When default parameter is created at function body, at function call we can ignore the argument (optional argument).
+3. default parameters should be always specified at function body at last (which means non default parameters cant be created after default parameters).
+
+Example 1:					Example 2:
+
+def show(x, y=22):			def show(x=10, y=20):
+    print('x =',x)		    			print('x =',x)
+    print('y =',y)		    			print('y =',y)
+
+show(19)					show()
+show(30, 40)				show(500)
+							show(1000, 2000)
+Output:				
+	x = 19					Output:
+        y = 22						x = 10
+        x = 30						y = 20
+        y = 40						x = 500
+								y = 20
+								x = 1000
+								y = 2000
+
+Example 3:
+
+def show(x, y=22, z):	Error-Parameter without a default follows parameter with default
+	code here
+
+Named arguments
+
+	Arguments specified at function call can be mapped with parameters created at function body.
+	The advantage of this concept is, order of parameters and order of arguments can differ and by mapping exact values of arguments gets referred to exact parameters in function body.
+
+Example:
+
+def display(n, m, r):
+    print("Rollno =",r)   #19021
+    print("Name =",n)     #Shareef
+    print("Marks =",m)    #189.22
+
+def get_data():   # function definition/body
+    rno=int(input("Enter RollNo : "))
+    sname=input("Enter Name : ")
+    marks=float(input("Enter Marks : "))
+    display(r=rno, n=sname, m=marks)
+
+get_data()  # function call
+
+
+variable length parameter
+
+1. At function body, parameter can be created of variable length only one.
+2. To create a variable length parameter, parameter should be preceeded by *
+3. variable length parameter by default becomes tuple variable.
+4. The advantage of creating variable length parameter is, function can be called with 0 or more arguments.
+5. variable length parameter by default becomes optional parameter.
+
+Example:
+
+def display(*x):  
+    print("from display fn")
+    print(type(x))
+    for v in x:
+        print(v,end=' ')
+    print()
+
+
+display(10, 20, 30)
+display(77)
+display()
+display(10, 20, 30, 40, 50)
+display(100, 200)
+
+6. If variable length parameter is created with ** then it becomes dictionary.
+7. It stores data in key, value pairs.
+
+Example:
+
+def display(**x):  
+    print("from display fn")
+    print(type(x))
+    for k, v in x.items():
+        print(k,'->',v)
+
+display(a=10, b=29, c=15)
+
+
+Global variable
+
+1. A variable which is created in a script block is called global variable.
+2. It is accessible thru out the script/module including all the user created functions but it cant be modified.
+
+Example 1:
+
+i=35 # global variable
+
+def show():  # function body
+    x=18   # local variable
+    print("x =",x)
+    print("show : i =",i)
+
+
+def display(): # function body
+    y=25   # local variable
+    print("y =",y)
+    print("display : i =",i)
+
+
+show()     # function call
+display()  # function call
+print("Script : i =",i)
+
+3. Variable created in global, if the same is created in local then priority is given to local variable and in the other blocks global variable works.
+
+Example 2:
+
+i=35 # global variable
+
+def show():  # function body
+    x=18   # local variable
+    print("x =",x)
+    i=77   # local variable
+    print("show : local i =",i)
+
+
+def display(): # function body
+    y=25   # local variable
+    print("y =",y)
+    print("display : i =",i)
+
+
+show()     # function call
+display()  # function call
+print("Script : i =",i)
+
+4. In a function, variable can be made as global by using a keyword called "global".
+5. variable created with global keyword is accessible thru out the module.
+6. It support only to create one or more global variables
+7. object(value) to global variable need to specified in a separate statement.
+
+Example 3:
+
+def show():  # function body
+    x=18   # local variable
+    print("x =",x)
+    global i   # global variable
+    i=77  
+    print("show : i =",i)
+
+def display(): # function body
+    y=25   # local variable
+    print("y =",y)
+    print("display : i =",i)
+
+show()     # function call
+display()  # function call
+print("Script : i =",i)
+
+8. When global variable and local variable having same name with different objects(values) and to use them in a function;
+	a. local variable directly works
+	b. global variable works with globals() followed by global variable name
+
+Example 4:
+
+i=27  # global variable
+
+def show():  # function body
+    i=19 # local variable
+    print('local i =',i)
+    print('global i =',globals()['i'])
+
+
+show()     # function call
+
+Recursion
+
+1. A function being called within itself is called recursion.
+2. In python recursive function never enters into infinite process.
+3. A recursive function in python will be repeated till it reaches to a default maximum limit of 1000.
+4. A recursion limit can be customized.
+5. sys module provides following functions;
+	getrecursionlimit()	provides default/customized recursion limit
+	setrecursionlimit()	supports to change the default recursion limit to 
+				user defined value.
+6. A recursive function can be controlled by specifying user defined condition.
+
+Example 1:
+
+import sys
+
+def show():
+    print("In show")
+    print("2nd line of show")
+    show() 
+
+print("Default recursion limit is...",sys.getrecursionlimit())
+sys.setrecursionlimit(2000)
+print("Default recursion limit is...",sys.getrecursionlimit())
+
+show()
+
+Example 2: Write a program to input n value. Display factorial of a given number using recursive function?
+
+def fact(x):
+    if x==1:
+        return 1;
+    else:
+        f=x*fact(x-1)
+    return f
+
+n=int(input("Enter n value : "))
+res=fact(n)
+print("Factorial of",n,"is",res)
+
+Example 3: Write a program to input n value. Display sum of individual digits of a number using recursive function?
+
+Example 4: Write a program to input n value. Display reverse of a given number using recursive function?
+
+
+			Anonymous Functions (Nameless/UnNamed Functions)
+
+1. These functions are created without name of function.
+2. These functions in python are created using a keyword called "lambda".
+3. These functions will allow to execute one line expressions.
+4. The advantage of creating anonymous function is to write a line of code that provides instant execution.
+
+Syntax:
+		variable = lambda parameters : expression
+					|		|_ code to execute & return value
+					|_ input to anonymous function
+
+Example 1: Write a program to input n value. square that input thru a named / anonymous function. Display the result?
+
+
+	Named Function				    Anonymous function
+
+def sq(x):					res=lambda x : x*x
+    return x*x
+
+n=int(input("Enter n value : "))		n=int(input("Enter n value : "))
+print("Square of",n,"is",sq(n))			print("Square of",n,"is",res(n))
+#res=sq(n)
+#print("Square of",n,"is",res)
+
+Example 2: Write a program to input 2 values. Find its product using anonymous function
+
+res=lambda x, y: x*y
+
+a=int(input("Enter a value : "))
+b=int(input("Enter b value : "))
+print("Product of",a,"and",b,"is",res(a, b))
+
+Example 3: Write a program to input 2 values. Find the biggest using anonymous function
+
+res=lambda x, y: "a is big" if x>y else "b is big"
+
+a=int(input("Enter a value : "))
+b=int(input("Enter b value : "))
+print(res(a, b))
+
+Function Alias
+
+1. It is other name provided for a function.
+2. When function names are lengthy then it can be provided with alias, so that the function can be called for execution in a easy way.
+3. Multiple aliases can be provided for a function.
+
+
+Example:
+
+def display_info():
+    print("From display_info function")
+    print("Last line of function")
+
+d=display_info    # function alias - another short name is provided to a function
+print(id(display_info))
+print(id(d))
+d()
+d()
+
+Nested Functions
+
+1. A function definition created inside another function definition is called nested function.
+2. Nested function cant be called for execution directly from script block.
+3. Nested function can be called for execution from outer function definition
+4. Nested function can be created with parameters as well (depending on the requirement of application)
+
+Syntax:
+
+def func_name1():		Outer function
+	statements
+	def func_name2():	Nested function
+		statements
+	func_name2()		call to nested function can be for any number of times
+	statements
+
+Example:
+
+def f1(): # outer function
+    print("In f1 function")
+    print("2nd line of f1 function")
+    def f2():  # Nested function (or) inner function
+        print("In f2 function")
+        print("2nd line of f2 function")
+    f2() # calling f2 function definition from f1 function definition
+    print("Last line of f1 function")
+
+f1()
+print("Thank you")
+
+Output:
+
+In f1 function
+2nd line of f1 function
+In f2 function
+2nd line of f2 function
+Last line of f1 function
+Thank you
+
+
+Higher Order Functions
+
+1. A function is called higher order function;
+	a. when a function name is sent as argument.
+	b. when a function name is returned from a function.
+
+2. Higher order functions can be;
+	a. user defined functions
+	b. built-in functions
+
+3. It is a process of operating a function from another function.
+4. Multiple function names can be sent as arguments and can also be returned from functions.
+
+Example 1: to know the type of builtin and user defined function
+
+def show():
+    print("In show function")
+
+print(type(show))
+print(type(print))
+print(type(id))
+print(type(input))
+
+Example 2: print function name as argument 
+
+def show(p):
+    p(type(p))
+    p("In show function")
+    p("last line of show function")
+
+show(print)
+
+Example 3: print, input function names as arguments
+
+def show(n, f):
+    if n==1:
+        f("in show function")
+        f("f means print function")
+        f("Thank you")
+    if n==2:
+        x=int(f("Enter value : "))
+        print("x =",x)
+
+
+show(1, print)
+show(2, input)
+
+Example 4: Function returning function name
+
+def show():
+    return print
+
+p=show()
+p("In script block")
+p("Thank you")
+
+Example 5: Function returning multiple function names
+
+def show():
+    return print, input
+
+f=show()
+f[0](type(f))
+f[0]("In script block")
+i=int(f[1]("Enter value : "))
+f[0]('i =',i)
+
+Example 6: Sending multiple function names as arguments
+
+def show(*f):
+    f[0]("In show function")
+    n=int(f[1]("Enter value : "))
+    f[0]("n =",n)
+
+show(print, input)
+
+Example 7: Higher order function for user defined functions
+
+
+
+def show(t):
+    print("In show function")
+    print("2nd line of show function")
+    def display():
+        print("In display function")
+        t()
+        print("Last line of display function")
+    print("Last line of show function")
+    return display
+
+def test():
+    print("In test function")
+    print("Last line of test function")
+
+
+
+d=show(test)
+d()
+print("Thank you")
+
+Output:
+
+In show function
+2nd line of show function
+Last line of show function
+In display function
+In test function
+Last line of test function
+Last line of display function
+Thank you
+
+Builtin higher order functions
+
+filter()
+	It is higher order function since it takes function name as argument.
+	This function takes input, process that input and returns filtered result.
+
+Syntax:		variable = filter(function_name, sequence)
+		
+	function_name can be named or anonymous.
+	sequence can be list, tuple, ....etc.
+
+Example 1: Write a program to filter the list for extracting all even numbers?
+
+	With named function			With anonymous function
+
+def evenodd(n):
+    if n%2==0:
+        return True
+
+lst=[19, 17, 24, 35, 12, 93]			lst=[19, 17, 24, 35, 12, 93]
+res=list(filter(evenodd, lst))			res=list(filter(lambda n:n%2==0, lst))
+print(res)					print(res)
+
+Example 2: Write a program to filter the list for extracting all +ve numbers?
+
+	With named function			With anonymous function
+
+def chknos(n):
+     if n>0:
+         return True
+
+lst=[25, -78, 12, -89, -10, 33, -15]		lst=[25, -78, 12, -89, -10, 33, -15]
+res=list(filter(chknos, lst))			res=list(filter(lambda n:n>0, lst))
+print(res)  					print(res)
+
+
+Example 3: Write a program to input a string. filter all vowels from that string?
+
+
+Example 4: Write a program to input list of strings. filter all those strings which are more than 5 characters?
+
+
+map()
+	It is also higher order function since it also takes function name as argument.
+	It is used to perform operation on every object in a sequence.
+
+Syntax:		var = map(function, sequence)
+				
+	function - can be named or anonymous (nameless)
+	sequence - can be list, tuple, ...etc.
+
+Example 1: Write a program to create a list and calculate square of every object in a list with and without using map function?
+
+Without map function		with named and		with map and anonymous function 
+				map function
+
+def sq(lst):		    def sq(n):
+    s=list()		         return n*n
+    for obj in lst:
+        c=obj*obj
+        s.append(c)
+    return s
+
+lst=[8, 6, 9, 4, 7, 2]	     lst=[8, 6, 9, 4, 7, 2]	lst=[8, 6, 9, 4, 7, 2]
+res=sq(lst)		     res=list(map(sq, lst))	res=list(map(lambda n:n*n, lst))
+print(res)		     print(res)			print(res)
+
+
+Example 2: Write a program to create 2 lists. Find the sum of objects of 2 lists.
+
+lst1=[19, 26, 10, 43, 12]
+lst2=[20, 15, 82, 59, 32]
+lst3=list(map(lambda n1, n2:n1+n2, lst1, lst2))
+print(lst3)
+
+reduce()
+
+1. This function will take sequence of objects, process those objects and reduces to a single object.
+2. This function is provided by a module called functools, which need to be imported.
+
+Syntax:		var = reduce(function, sequence)
+
+	function - named or anonymous
+	sequence - list, tuple, ....etc.
+
+Example: Finding sum of objects in a list using reduce higher order function
+
+from functools import reduce
+
+lst=[19, 26, 10, 43, 12]
+s=reduce(lambda n1, n2:n1+n2, lst)
+print("Sum is...",s)
+
+sorted()
+	It is also a higher order function, which can be used to arrange objects of a sequence in ascending order.
+	sequence will be list of strings and they are ordered based on their lengths.
+
+Example:
+
+lst=['python','hyd','language','nareshit','ahmed']
+res=sorted(lst, key=lambda s:len(s))
+print(res)
+
+Nested Lambda Expressions
+
+1. It is similar to nested functions.
+2. A lambda expression created inside another lambda expression is called nested lambda expression.
+3. Execution of nested lambda expression will be similar to nested function,
+   where 1st outer lambda expression is executed and then inner lambda expression is executed.
+4. Lambda expression can be provided with default parameters.
+
+Example 1:
+
+f=lambda a=17, b=26:lambda c:a+b+c
+
+x=f()
+print("Sum of 3 values is...",x(10))
+
+Note: step 1: 1st calls outer lambda expression, which is with 2 default parameters
+      step 2: reference of 1st lambda expression will be returned to x
+      step 3: x will call nested lambda expression which is with 1 parameter 
+
+Example 2: 
+
+l1=lambda x:lambda y:x*y			l1=lambda x:lambda y:x*y
+l2=l1(12)							res=l1(12)(10)
+res=l2(10)							print("product is...",res)
+print("product is...",res)
+
+Function Decorator
+
+1. It is a special function that wraps another function to add additional behaviour (extension) without modifying the original structure.
+2. These functions are often used;
+	a. logging
+	b. performance measurement
+3. Components of function decorator;
+	a. Original function - It is the base function, which performs the core task.
+	b. Function decorator - It wraps the original function that takes as argument.
+	c. Wrapper function - It is a part of decorator which enhances the behaviour of original function.
+4. Function decorator will take original function as argument and returns reference of wrapper function.
+5. To invoke decorator function, it should be preceeded by @
+6. If decorator function is called for execution more than once then 1st time it executes only decorator function and next decorator immediate to original function will execute all 3 functions.
+
+Example 1:
+
+def show(t):   # function decorator
+    print("In show function")
+    print("2nd line of show function")
+    def display():   # wrapper function
+        print("In display function")
+        t()
+        print("Last line of display function")
+    print("Last line of show function")
+    return display
+
+@show
+def test():    # original function
+    print("In test function")
+    print("Last line of test function")
+
+test()
+print("Thank you")
+
+Output:
+
+In show function
+2nd line of show function
+Last line of show function
+In display function
+In test function
+Last line of test function
+Last line of display function
+Thank you
+
+Example 2: 
+
+def show(t):   # function decorator
+    print("In show function")
+    print("2nd line of show function")
+    def display():   # wrapper function
+        print("In display function")
+        t()
+        print("Last line of display function")
+    print("Last line of show function")
+    return display   
+
+@show
+@show
+def test():    # original function
+    print("In test function")
+    print("Last line of test function")
+
+test()
+print("Thank you")
+
+Output:
+
+In show function
+2nd line of show function
+Last line of show function
+In show function
+2nd line of show function
+Last line of show function
+In display function
+In test function
+Last line of test function
+Last line of display function
+Thank you
+
+
+Example 3: 
+
+def deco(fn):
+    def wrap(n):
+        if n=="Ahmed":
+            print("Hi!!!....",n)
+        else:
+            fn(n)
+    return wrap
+
+@deco
+def orig(name):
+    print("Hello!!!....",name)
+
+
+orig("Naresh")
+orig("Ahmed")
+orig("Shareef")
+
+Output:
+	Hello!!!.... Naresh
+	Hi!!!.... Ahmed
+	Hello!!!.... Shareef
+
+Example 4: 
+
+def divide(fn):
+    def chkdiv(x, y):
+        print(x,'is getting divided by',y)
+        if y==0:
+            print("Cant divide the number by zero")
+        else:
+            return fn(x, y)
+    return chkdiv
+
+@divide
+def div(a, b):
+    return a/b
+
+print(div(5, 2))
+print(div(4, 0))
+print(div(22, 7))
+
+Function Generator
+
+1. It is a special function, which returns iterator object.
+2. It works similar to normal functions but differs at one point i.e. function returns values using return keyword and function generator returns values using yield keyword
+3. When a function definition is enclosed with a statement using yield keyword then it becomes function generator and it stops normal calling to function.
+4. return in a function terminates the function whereas yield in function pauses the function.
+5. Code written in function decorator will execute using next() function.
+6. yield can return one or more values.
+7. next() function will execute the function till yield appears and then continues the execution from the statements after last yield till next yield and so on it continues till iteration is stopped.
+
+Example 1:
+
+def show():
+    print("In show function generator")
+    print("2nd line of show function generator")
+    yield "hyd"
+    print("3rd line of show function generator")
+    yield "python"
+
+
+x=show()
+print(type(show))	# <class 'function'>
+print(type(x))		# <class 'generator'>
+print(next(x))
+print(next(x))
+print(next(x))		# StopIteration
+
+Example 2: yield returning multiple values
+
+def show():
+    print("In show function")
+    yield 'hyd','ts'
+    print("2rd line of show function")
+    yield 'python','lang'
+
+
+x=show()
+print(type(show))
+print(type(x))
+print(next(x))
+print(next(x))
+print(next(x))
+
+					Modules
+
+1. Module is defined as, "collection of variables, functions and classes".
+2. Module is a program source code file created which has .py extension.
+3. Modules are of 2 types;
+	a. builtin modules 	(software provided)
+	b. user defined modules (Created by developer)
+4. A Module can be imported to use the properties created in that module;
+	a. import module_name
+	b. import module_name as module_alias
+	c. from module_name import * / variables, functions, classes
+							(or)
+	    from module_name import * / variable as alias, function as alias, ........
+
+5. The advantage of importing a module is to have reusability of variables, functions and classes that are enclosed in it.
+6. When a module created by user gets executed directly then it is direct execution.
+7. When a module created by user gets executed from another module then it is indirect execution.
+8. When a module is executed indirectly then python compiler creates a special folder named __pycache__ and creates a file in it with .pyc extension.
+9. .pyc file contains byte code.
+10. Bytecode is generated once and saved in a .pyc file within a __pycache__ directory for faster loading on subsequent runs. 
+
+Python Direct Execution  Process	-	refer to .png file
+Python Indirect Execution Process (Module Importing and Cache Utilization) 	-	refer to .png file
+Python Indirect Execution of Modules  	-	refer to .png file
+
+Example 1:	prog26.py
+
+a=178
+
+def show():
+    print("In show function of prog26 module")
+    print("Last line of show function of prog26 module")
+
+
+						prog27.py
+Method 1:										Method 2:
+
+import prog26									import prog26 as p
+
+print("This code is from prog27 module")		print("This code is from prog27 module")
+print("a =",prog26.a)							print("a =",p.a)
+prog26.show()									p.show()
+
+
+Method 3:
+
+from prog26 import *
+
+print("This code is from prog27 module")
+print("a =",a)
+show()
+
+11. If syntax 1 is used for importing a module then all the properties of that module should be used preceeded by module name.
+12. If syntax 2 is used for importing a module then all the properties of that module should be used preceeded by module alias name.
+13. If syntax 3 is used for importing a module then all or specified properties of that module can be used directly (without module name as qualifier)
+14. import to a module any number of times will still execute the module only for once.
+15. Inorder to execute a module more than once then importlib module should be imported and it provides a function called reload()
+16. Number of times reload() is used those many times a module gets executed.
+17. In Python 2 reload() function was provided by a module called imp
+18. In Python 3 imp module is deprecated to importlib
+
+Example 2:
+
+prog28.py
+
+print("This Message From Prog28 module")
+print("Thank you")
+
+prog29.py
+
+import prog28
+from importlib import reload
+
+print("Hello!!!... Iam Prog29 module")
+print("Last Message From Prog29 module")
+reload(prog28)
+reload(prog28)
+reload(prog28)
+
+Note:
+1. How to view the byte code of a created module (.py file)?
+	C:\folder>py -m dis module_name.py
+
+2. How to create .pyc file for every required module, even if it is being executed directly?
+	C:\folder>py -m py_compile module_name.py
+
+	py_compile - it is a builtin module provides compiler to compile source code and creates .pyc file to store byte code.
+
+3. How to get information about builtin / user defined module?
+	dir() / dir(module_name)
+		It provides following information about currently working module or imported module;
+		a. variable names
+		b. function names
+		c. class names
+		d. builtin variables
+Example:
+
+import prog26
+x=189
+y=2.4
+
+def show():
+    z=True
+    print("In show function")
+    print("Last line of show function")
+    print("z =",z)
+
+show()
+print(dir())
+print(dir(prog26))
+
+Builtin Variables
+1. In python, builtin variables are special variables that are automatically available for every module created by developer.
+2. These variables are prefixed and suffixed by 2 underscores.
+3. These variables provide information about a program or an environment.
+
+	__annotations__
+	__builtins__
+	__doc__
+	__file__
+	__loader__
+	__name__
+	__package__
+	__spec__
+
+What is a namespace?
+	In python, namespace is a container that stores identifiers and their corresponding objects.
+				(or)
+	Namespace is a dic4 typetionary which will map variables with their respective values.
+
+What are the types of namespaces which python supports?
+	 4 types of namespaces - LEGB rule
+		a. Local namespace
+		b. Enclosing namespace
+		c. Global namespace
+		b. Builtin namepace
+
+Example:
+
+x=25
+
+def show():
+    y=17.22
+    print("from show function")
+    print("Length = ",len([12, 23, 34, 19])
+
+Memory structure for searching in a module following LEGB rule;
+
+	Local Namespace (within a function)
+		y -> 17.22
+	Global Namespace (Within a module)
+		x -> 25
+	Builtin Namespace
+		print,
+		len 
+
+What is enclosing namespace?
+	It works only for nested functions.
+
+Example:
+
+x=111
+
+def outer():
+    y=26
+    def inner():
+        print('x =',x)
+    inner()
+
+outer()
+
+Memory structure for the above program using LEGB rule;
+
+	Local Namespace
+		Empty
+	Enclosing Namespace
+		y -> 26
+	Global Namespace
+		x -> 111
+	Builtin Namespace
+		print
+
+__builtins__
+
+1. This builtin variable is searched in builtin namespace.
+2. It is alias to builtins module.
+3. builtins is a module which is by default imported.
+4. All the functions, variables, classes provided by this module are used directly.
+
+Example:
+
+>>> import builtins
+>>> __builtins__ == builtins
+True
+>>> __builtins__.print('Python programming language')
+Python programming language
+>>> __builtins__.len([12, 23, 10])
+3
+
+__doc__
+1. This special variable will extract document which is created in a module.
+2. document is created using triple single/double quotes.
+
+Example:
+
+'''
+program developed for demonstration to
+builtin variable document
+'''
+
+print("In module")
+
+def show():
+    print("In function")
+    print(__doc__)
+
+show()
+print(__doc__)
+
+__file__
+	This variable will provide the file name with its path which is in execution.
+
+Example: 
+
+print("In module")
+print(__file__)
+
+
+__spec__, __loader__
+
+The __spec__ special variable (or module attribute) contains the Module Spec, an object encapsulating all the architectural metadata used by the import system to locate and load that module. 
+	It contains critical keys required for code execution and introspection:
+	__spec__.name	: The fully qualified name of the module.
+	__spec__.loader	: The loader object responsible for executing the module.
+	__spec__.origin	: The structural path to the source file or built-in location.
+		
+	The __loader__ special variable contains the actual loader object that the Python import system used to load and initialize a module. Python attaches this loader object to the module as __loader__ for runtime introspection and troubleshooting.
+
+Example:
+
+import math
+import sys
+import prog26
+
+print(prog26.__loader__)
+print(prog26.__spec__)
+print(sys.__spec__)
+print(math.__spec__)
+print(math.__spec__.name)
+print(math.__spec__.loader)
+print(math.__spec__.origin)
+print("This code is from prog27 module")
+print("a =",prog26.a)
+prog26.show()
+
+__name__
+
+1. This special variable will tell python how the module is being executed.
+2. It returns __main__ if the module is being executed directly else returns module name 
+if it is being executed indirectly.
+
+Example: Prog26.py
+
+#print(__name__)
+
+if __name__=='__main__':
+    print("Module executed directly",__name__)
+else:
+    print("Module executed thru another module",__name__)
+
+a=178
+
+def show():
+    print("In show function of prog26 module")
+    print("Last line of show function of prog26 module")
+
+Prog27.py
+
+import prog26
+
+print(__name__)# __main__
+print("This code is from prog27 module")
+print("a =",prog26.a)
+prog26.show()
+
+					Packages
+
+1. Package is a terminoloy used in python for a folder/directory.
+2. Package is defined as collection of modules and sub packages.
+3. Package always contains related modules in it.
+4. In older versions of python, inorder to consider a folder as package then within that folder one empty python file by the name __init__.py was created. In advanced versions of python this rule is removed. A folder created to store modules is now by default a package
+
+Advantages of packages
+
+1. To avoid naming conflicts among the modules.
+2. It will improve modularity in the application.
+
+Types of Packages
+
+1. Private package	-	created in a user created folder 
+2. Public package	-	created at python software location
+
+Working of private package - refer to .png file
+
+Example:
+
+Step 1: Create a folder named MyPack1 in a folder Batch9am_21.
+Step 2: Create an empty file in MyPack1 as __init__.py
+Step 3: Create a module named prg1.py in MyPack1 package.
+
+def show():
+    print("From Show Function of MyPack1 Package of prg1 Module")
+
+Step 4: Create a module named prg2.py in MyPack1 package.
+
+def display():
+    print("From Display Function of MyPack1 Package of prg2 Module")
+
+Step 5: Create a folder named MyPack2 in a folder Batch9am_21.
+Step 6: Create an empty file in MyPack2 as __init__.py
+Step 7: Create a module named prg1.py in MyPack2 package.
+
+def testing():
+    print("From testing function of MyPack2 Package of prg3 Module")
+
+Step 8: Create a new module named access.py in Batch9am_21 folder (where packages are available)
+
+import MyPack1.prg1
+import MyPack1.prg2
+import MyPack2.prg1
+
+print("Iam from accessing module")
+MyPack1.prg1.show()
+MyPack1.prg2.display()
+MyPack2.prg1.testing()
+print("Thank you from accessing module")
+
+Step 9: Run the accessing module all packages will be executed.
+Step 10: Copy this access.py into some other folder(Temp) and then run that module will provide error - ModuleNotFoundError - MyPack1.
+
+	Implementation of above example to private package - refer to .png file
+
+Public Packages
+	These packages are created in python software location whereever it is installed.
+	These packages are created at the following path;
+
+		C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages
+					  (or)
+				C:\Python312\Lib\site-packages
+
+	The advantage of creating a package in the above mentioned folder is that package can be accessed from any location.
+
+Step 1: Move the packages MyPack1, MyPack2 which were created in Batch9am_21 folder to the folder of python software location - site-packages
+
+Step 2: Open access.py which is Batch9am_21 folder and execute it (will run the package)
+Step 3: Open access.py which is in Temp folder and execute it (will run the package)
+
+Implementation of public package - refer to .png file
+
+Working with random module
+
+1. This module will support to generate random numbers in different ways, which may be helpful providing security to application (for authentication), in development of games, in cryptography, ...etc.
+
+2. This module provides various functions to generate random values.
+
+random() - 0<x<1  (0 & 1 not included)
+	It will generate sequence of numbers between 0 and 1.
+	It does not take any arguments.
+
+>>> import random
+>>> for i in range(1, 11):
+...     print(random.random())
+
+randint(n1, n2)
+	generates random integers including specified n1 and n2 values.
+
+>>> for i in range(1, 6):
+...     print(random.randint(50, 60))
+
+uniform(n1, n2)
+	generates random real values including specified n1 and n2 values.
+
+>>> for i in range(1, 6):
+...     print(random.uniform(50, 60))
+
+randrange(n1, n2, n3)
+	n1 - start value
+	n2 - stop value
+	n3 - step value (it is optional)
+	generates random integer values in a specified range.
+
+>>> for i in range(1, 6):
+...     print(random.randrange(50, 60))
+
+choice(seq)
+	It will generate objects of a sequence in random.
+
+>>> lst=['naresh','karan','shareef','hyd','python']
+>>> for i in range(1, 6):
+...     print(random.choice(lst))
+
+
+Note:
+
+1. Function is collection of instructions.
+2. Module is collection of variables, functions, classes.
+3. Package is collection of modules.
+4. Library is collection of packages.
+
+				File Handling
+
+1. It is one way to store data permanently into hard disk.
+2. Files in python are classified into 2 types;
+	a. Text Files	- supports to store text content.
+	b. Binary Files - it supports to manage .jpg, .jpeg, gif, audio, video files.
+3. Following are the functions provided by python to work with file handling;
+
+	open()	-  It is to open a file in required file opening mode.
+
+	Syntax:	variable = open(file_name, file_mode [,encoding])
+
+	file_name : to specify file name with path which stores user required content.
+	file_mode : it explains purpose of opening a file;
+		    w - file opened for writing
+		    a - file opened for append (it will 1st check whether file is
+						existing or not. if does not exist
+						creates a file. if exists will append
+						the content into that file)
+		    r - file opened for reading (if file doesnt exist will provide error)
+		    x - file opened for exclusive (it will also check whether file is
+						  existing or not. If exists returns Err)
+		    r+ - read and append 
+	   	    w+ - write and read
+		    a+ - append and read
+	Note:
+	    Inorder to open a file in binary mode;
+		wb, ab, rb, r+b, w+b, a+b
+	    By default text file gets opened in ANSI encoding type - which python provides as cp1252 (code page)
+	    Other encoding types can be utf-8, utf-16 (universal text format)
+
+Example 1:
+
+f=open("Demo.txt","w")
+print(f.name)		# Demo.txt
+print(f.encoding)	# cp1252
+print(f.readable())	# False
+print(f.writable())	# True
+print(f.closed)		# False
+f.close()
+print(f.closed)		# True
+
+Writing content(text) into a file
+
+	write(text) - to write single line of text.
+	writelines(seq) - to write multiple lines of text.
+
+Example 2: To write the text into file.
+
+f=open("Demo.txt","w")
+f.write('Naresh Technologies\n')
+f.write('Python is programming language\n')
+f.close()
+
+		(or)
+
+f=open("Demo.txt","a")
+
+while True:
+    ln=input("Enter line of text or no input to terminate : ")
+    if len(ln)==0:
+        break
+    f.write(ln+'\n')
+
+f.close()
+
+Example 3: Input file name, if does not exist create a file else provides FileExists err
+
+fn=input("Enter file name to create : ")
+f=open(fn,"x")
+
+while True:
+    ln=input("Enter line of text or no input to terminate : ")
+    if len(ln)==0:
+        break
+    f.write(ln+'\n')
+
+f.close()
+
+Reading text from file
+
+1. read() 	reads total text from a file.
+2. read(n)	reads n characters from a text file.
+3. readline()	reads one line of text from a file.
+4. readlines()	reads multiple lines from a file
+
+Example 4: to read complete content from a file
+
+fn=input("Enter file name to create : ")
+f=open(fn,"r")
+print(f.read())
+f.close()
+
+Example 5: to read n characters from a file
+
+fn=input("Enter file name to create : ")
+n=int(input("Enter number of characters to read : "))
+f=open(fn,"r")
+print(f.read(n))
+f.close()
+
+Example 6: to read line by line content from a file.
+
+fn=input("Enter file name to create : ")
+f=open(fn,"r")
+while True:
+    t=f.readline()
+    if len(t)==0:
+        break
+    print(t,end='')
+    
+f.close()
+
+Example 7: to read multiple lines content from a file.
+
+fn=input("Enter file name to create : ")
+f=open(fn,"r")
+lst=f.readlines()
+#print(lst)
+for ln in lst:
+    print(ln,end='')
+f.close()
+
+Example 8: Write a program to input 2 file names for source file and target file.
+	   Open source file is read mode and target file in write mode.
+           Copy the text from source file to target file.
+	   Display the text from target file.
+
+Example 9: Write a program to input 3 file names, 2 source files & 1 will be target file.
+	   Concatinate content from 2 files into a single file.
+	   Display the content from concatinated file?
+
+Example 10: Write a program to input a file name.
+	    Provide the following information?
+		a. no. of characters in a file.
+		b. no. of lines in a file.
+		c. no. of words in a file.
+		d. no. of digits in a file.
+		e. no. of vowels in a file.
+		f. no. of consonents in a file.
+
+opening a file using "with" keyword
+	When a file is opened using "with" keyword, it will create a block and will support to perform operation based on specified file opening mode.
+	The advantage of opening a file using "with" keyword, file automatically gets closed whenever it comes out of that block.
+
+Example 11: Program to create a file with file opening as "w" and store text into it.
+
+with open("Demo3.txt","w") as f:
+    f.write("welcome to python programming\n")
+    f.write("Hello!!...\n")
+    f.write("Thank you\n")
+
+print(f.closed)
+
+tell() and seek()
+
+tell() - it returns the cursor position in a file.
+	 by default it will be always at 0.
+
+Example 12:
+
+f=open("Demo3.txt","r")
+print(f.tell())
+d=f.read(8)
+print(d)
+print(f.tell())
+d=f.readline()
+print(d)
+print(f.tell())
+
+seek(offset, position)
+	position can be with standard values as 0, 1, 2.
+	0 indicates beginning of file.
+	1 indicates current position in file.
+	2 indicates end of file
+
+	offset is to make the cursor transfer in a file at required position.
+	It can move the cursor in forward and backward direction.
+	
+Example 13:
+
+f=open("Demo3.txt","r")
+print(f.tell())	# 0
+f.seek(0, 2)    # moves cursor to end of file
+print(f.tell())	# 54
+f.seek(0, 0)    # moves cursor again to beginning of file
+print(f.tell())	# 0
+
+Example 14: 
+
+f=open("Demo3.txt","r")
+print(f.tell())		# 0
+f.seek(11,0)
+print(f.tell())		# 11
+d=f.read(6)
+print(d)		# python
+print(f.tell())		# 17
+
+Example 15:
+
+f=open("Demo3.txt","r+")
+print(f.tell())
+f.seek(11,0)
+print(f.tell())
+f.write("??????")
+print(f.tell())
+d=f.read()
+print(d)
+f.close()
+
+Example 16: 
+
+f=open("Demo3.txt","r+")
+print(f.tell())
+f.seek(11,0)
+print(f.tell())
+f.write("??????")
+print(f.tell())
+f.seek(11,0)
+d=f.read()
+print(d)
+f.close()
+
+Example 17:
+
+f=open("Demo3.txt","r+")
+print(f.tell())
+f.seek(11,0)
+print(f.tell())
+f.write("??????")
+print(f.tell())
+f.seek(0,0)	# transfers the cursor to 0th position and to beginning of file
+d=f.read()
+print(d)
+f.close()
+
+Handling Binary File Data
+	Binary file opening mode is needed when operations are performed over image files, audio, video files, ...etc.
+	To open a file in binary mode following file opening modes can be specified;
+		wb, rb, ab, r+b, w+b, a+b
+
+Example 18:
+
+f1=open("Image1.jpg","rb")
+f2=open("ImageC.jpg","wb")
+d=f1.read()
+'''for ch in d:
+    print(ch,end='')'''
+f2.write(d)
+f1.close()
+f2.close()
+
+Working with csv files (Comma Separated Values)	
+
+1. To work with csv files, python provides a module called csv, which need to be imported.
+2. It supports to write data of different types into csv file.
+3. csv module provides writer() and reader() functions.
+4. writer() function will create a reference to csv file and creates object thru which we can store data.
+5. reader() function will read the data from csv file.
+
+Example 1: Write a program to create .csv file and store data related to empid, ename, salary and deptid of employees?
+
+import csv
+
+with open("emps.csv","w",newline='') as f:
+    w=csv.writer(f)
+    w.writerow(['EmpId','EName','Salary','DeptId'])
+    opt="yes"
+    while opt=="yes":
+        eid=int(input("Enter Employ Id : "))
+        en=input("Enter Employ Name : ")
+        pay=float(input("Enter Employ Salary : "))
+        dno=int(input("Enter DeptId : "))
+        w.writerow([eid, en, pay, dno])
+        opt=input("Enter yes to continue no to stop : ")
+
+Example 2: Write a program to read the data from .csv file?
+
+import csv
+
+f=open("emps.csv","r")
+d=csv.reader(f)
+lst=list(d)
+for r in lst:
+    for c in r:
+        print(c,'\t',end='')
+    print()
+f.close()
+
+
+Working with JSON
+
+1. JSON is JavaScript Object Notation.
+2. JSON is text based file for storing and transporting data.
+3. JSON is light weight data interchange format.
+4. JSON is mostly used for exchanging data across languages compared to XML (Extensible Markup Language). XML is heavy weight and presenting data thru tags.
+5. JSON is platform independent.
+6. To work with JSON, python provides a module called json, which need to be imported.
+7. In JSON, data is represented in key, value pairs, where key can be of string type and values can be of different types.
+
+Data Types of JSON
+
+1. String
+2. Number
+3. Boolean
+4. Null
+
+Example 1: JSON with object followed by key, value pairs as data.
+
+{
+  "employee":{
+		"empid":17812,
+		"ename":"Shareef",
+		"salary":17233.22
+             }
+}
+
+employee is object
+empid, ename, salary are keys
+17812, Shareef, 17233.22  are values
+
+Example 2: JSON with object with list of multiple key, value pairs as data.
+
+{
+  "employees":[{
+		"empid":17812,
+		"ename":"Shareef",
+		"salary":17233.22
+               },
+	       {
+		"empid":21312,
+		"ename":"Karan",
+		"salary":27213.22
+               }]
+}
+
+Example 3: Write a program to create a dictionary with key, value pairs and store that dictionary in json format?
+
+import json
+
+d={'a':34,'b':18,'c':71,'d':15}
+jd=json.dumps(d,indent=4)
+print(jd)
+
+Output:
+
+{
+    "a": 34,
+    "b": 18,
+    "c": 71,
+    "d": 15
+}
+
+Example 4: Write a program to create a list of dictionary with multiple key, value pairs
+
+import json
+
+d=[{'a':34},{'b':18,'c':71,'d':15}]
+jd=json.dumps(d,indent=4)
+print(jd)
+
+Output:
+
+[
+    {
+        "a": 34
+    },
+    {
+        "b": 18,
+        "c": 71,
+        "d": 15
+    }
+]
+
+Example 5: Write a program to read the data from json file?
+
+info.json
+
+{
+    "a": 34,
+    "b": 18,
+    "c": 71,
+    "d": 15
+}
+
+import json
+
+f=open("info.json","r")
+d=f.read()
+jd=json.loads(d)
+print(jd)
+f.close()
+
+Example 6: Write a program to read the data from csv file and write the same to json file
+
+import csv
+import json
+
+with open("emps.csv","r") as f:
+    r=csv.reader(f)
+    data=[]
+    next(r)
+    for row in r:
+        data.append([{'EmpId':row[0],'EName':row[1],'Salary':row[2],'DeptId':row[3]}])
+        
+with open("emps.json","w") as f:
+    json.dump(data,f,indent=4)
+
+
+Working with os module
+
+1. This module provides special functions to perform file operations.
+2. This module has a sub module called "path" which need to imported separately.
+3. When os module is imported, path does not get import.
+
+Example 1: Write a program to input file name and check whether file is existing or not?
+
+import os.path
+
+fn=input("Enter file name to search : ")
+if os.path.exists(fn):
+    print("File is existing")
+else:
+    print("File is not existing")
+
+Example 2: Write a program to input file or directory and check whether they are existing or not?
+
+import os.path
+
+fd=input("Enter file name or dir name to search : ")
+if os.path.isfile(fd):
+    print("It is a file")
+else:
+    if os.path.isdir(fd):
+        print("It is a directory")
+    else:
+        print("Neither a file nor a directory")
+
+Example 3: getcwd() - returns current working directory
+
+import os
+
+print(os.getcwd())
+
+Example 4: listdir() 	if specified by .(dot) displays files and directories of current
+			working directory.
+			if specified by path then displays files and directories of
+			specified directory.
+
+import os
+
+print(os.listdir('.'))
+print(os.listdir('C:\Temp'))
+
+Example 5: walk()	it displays files and directories of current directory and
+			sub directory with its total hierarchy.
+
+import os
+
+for d, f, i in os.walk('.'):
+    print('Directory =',d)
+    print('Files =',f)
+    print(i)
+
+Example 6: mkdir() - to create directory, chdir() - to change directory
+
+import os
+
+os.mkdir('testing')
+os.chdir('testing')
+f=open('f1.txt','w')
+f.write("Hello!!!...\n")
+f.write("Thank you\n")
+f.close()
+
+Example 7: rmdir() - to remove directory (only if it is empty)
+	   removedirs() - to remove all directories that are available in tree structure
+	   makedirs() - to create multiple directories in a tree format.
+
+import os
+
+os.makedirs('d1\d2\d3\d4')
+print("Directories are created")
+os.removedirs('d1\d2\d3\d4')
+print("Removed all directories with its hierarchy")
+os.rmdir('C:\Temp')
+
+	rename() to rename file and directory
+
+os.rename("Demo.txt","Demor.txt")
+
+Example 8: system() - it is used to execute all the commands that are used at command
+		      prompt and it works only in command line shell but not in 
+		      IDLE shell.
+
+>>> import os
+
+>>> os.system('cls')
+>>> os.system('dir C:\Batch9am_21\*.txt')
+
+Example 9: Write a program to input file name. Check whether file is existing or not. 
+	   If exists then check whether file has .py extension or not.
+	   If file has .py extension then execute that file else display file cant be executed becoz of some other extension?
+
+import os
+
+fn=input("Enter file name to execute : ")
+
+if os.path.exists(fn):
+    print("File is existing at directory : ",os.getcwd())
+    if fn.find('.py')>=0:
+        print("Yes file has extension .py so can be executed")
+        os.system('py {}'.format(fn))
+    else:
+        print("File does not have .py extension so cant be executed")
+else:
+    print("File is not existing")
+
+
+Zip and Unzip files
+
+1. It is one of the mostly used concept in real time when projects are developed in python.
+2. It is a process of compressing (zip) and uncompress (unzip) required files.
+3. To work with zip and unzip, python provides a module called zipfile, which need to be imported.
+4. In this module a class is provided by name ZipFile and it need to be provided with file name, file opening mode and algorithm thru which zip and unzip can be implemented;
+	ZIP_STORED   - no compress (default)
+	ZIP_DEFLATED - mostly used algorithm for compress
+	ZIP_BZIP2    - provides better compressing but slow in working
+	ZIP_LZMA     - provides high compression but very slow in working
+
+	These algorithms are called built-in constants. Hence must to write them in capital letters only.
+5. Following are the advantages of zip file;
+	a. Memory can be saved.
+	b. Easy to transfer
+	c. Improved Performance
+
+Example 1: Write a program to create a zip file and stores the required files?
+
+from zipfile import *
+
+f=ZipFile('Files.zip','w',ZIP_DEFLATED)
+f.write("Demo.txt")
+f.write("Prog1.py")
+f.write("Prog2.py")
+f.write("Prog3.py")
+f.write("Prog4.py")
+f.write("Demon.txt")
+f.write("emps.json")
+f.close()
+	
+Example 2: Write a program to view the files that are stored in zip file?
+
+from zipfile import *
+
+f=ZipFile('Files.zip','r',ZIP_STORED)
+files=f.namelist()
+for file in files:
+    print(file)
+f.close()
+
+Example 3: Write a program to extract the files from zip file into another folder?
+
+from zipfile import *
+
+f=ZipFile('Files.zip','r',ZIP_STORED)
+f.extractall("C:\Temp")		(or)	f.extract("Demo.txt","C:\Temp")
+f.close()
+
+							Introduction to PyCharm:
+
+1. PyCharm is IDE (Integrated Development Environment) - used for programming to Python.
+2. PyCharm is developed by JetBrains.
+3. PyCharm is cross-platform IDE, which means it works on Win, Mac and Linux.
+4. PyCharm IDE has 2 editions;
+	a. Community edition 	-	free		-	Supports full python
+	b. Professional edition 	-	free (1 month)	-	Paid	-	Supports full Python, Django, HTML, CSS, JavaScript,
+																Flask, Pyramid, Angular, React.......etc.
+5. PyCharm - Community edition - has become open source in 2013 whereas 
+    PyCharm - Professional edition - is closed source.
+6. PyCharm IDE - is made available in official web site 
+				https://www.jetbrains.com/pycharm/download/?section=windows
+
+Features of PyCharm IDE
+
+1. Project and code navigation.
+2. Python code refactoring.
+3. Coding assistance and analysis with code auto completion, syntax and error highlighting.
+4. PyCharm has integrated python debugger.
+
+
+Download and Install PyCharm IDE
+
+Step 1: Open google.com
+Step 2: Download PyCharm
+			https://www.jetbrains.com/pycharm/download/?section=windows
+Step 3: Click on download -  for pure python development.
+			pycharm-2026.1.exe (setup file)
+Step 4: Select the downloaded - setup file - Right click and click on Run as Administrator
+			Click Yes
+Step 5: Click Next
+Step 6: Select drive and folder, where you want to install PyCharm 
+		C:\Program Files\JetBrains\PyCharm 2026.1
+		Click Next
+Step 7: Check - Create Desktop Shortcut
+		Check - Add  "Open folder as Project"
+		Check - .py extension
+		Check - Add "bin" folder to PATH
+		Click Next
+Step 8: Click Install
+Step 9: Select - I want to manually reboot later
+		Click on Finish
+
+Step 10: Open PyCharm - Community Edition
+		Select - Do not import settings
+		Click Ok
+
+Step 11: Click on New Project
+			Location : C:\Users\user\PycharmProjects\pythonProject
+			Uncheck - create main.py welcome script
+			Click on create
+
+Step 12: To change the default theme (Dark)
+		File Menu 
+			Settings
+				Appearance and Behaviour
+						Appearance
+							Theme : Light
+
+		Expand Editor
+			Select Font - Change Font name, Size, Line Height
+			Click Apply and Click Ok
+
+Step 13: Right click on Python Project
+
+		Click on New
+		Click on Python File
+		Name : Prg1
+
+a = int(input("Enter 1st value : "))
+b = int(input("Enter 2nd value : "))
+c = a * b
+print("Product is...", c)
+
+Step 15: To run python program - in PyCharm IDE
+
+		Method 1: 
+					Right click in Program window, 
+					Click on Run Prg1
+		Method 2:
+					In Title bar of PyCharm - Click on Run Prg1
+
+Step 16: Short cut keys in PyCharm IDE
+
+		Ctrl + Alt + L 					to beautify the code
+		Ctrl + Shift + F10					to execute the code
+		Ctrl + /							Comment / Uncomment - selected lines in code window
+
+Step 17: To remove line numbers from code window
+
+		Right click in the bar of line numbers
+		Appearance
+		Check/Uncheck Line numbers
+
+Step 18: To change font size in code window thru mouse wheel;
+
+			File -> Settings -> Editor -> General -> Check Change font size with Ctrl+Mouse Wheel
+			Select Active Editor
+			Click Apply and Click OK
+
+Step 19: To provide command line arguments in PyCharm
+
+Create a new Python program file - Prg2.py
+
+from sys import argv
+
+a = int(argv[1])
+b = int(argv[2])
+c = a + b
+print("Sum of", a, "and", b, "is", c)
+
+Method 1:
+
+	Right click in Code window
+		Click on Modify Run Configuration
+		Script parameters : 19 23
+		Click Ok
+
+	Right click in code window
+		click on Run Prg2
+
+Method 2:
+
+	Open Terminal (Alt + F12)
+	cd PythonPrograms
+	py Prg2.py 19 20
+
+	Note: exit will close the terminal
+
+To refactor the created code into function in PyCharm
+
+Create a new Python program file - Prg3.py
+
+print("Welcome")
+print("Thank you")
+
+	Select these 2 lines
+		Right click
+			Refactor
+				click on Extract Method
+					Method Name : show
+					Click Ok
+
+def show():
+    print("Welcome")
+    print("Thank you")
+
+
+show()
+
+
+	Right click in code window
+		click on Run Prg3
+
+Programming Techniques:
+
+1. Procedural Program
+2. Object Oriented Program (OOPs)
+3. Structured Program
+4. Event Driven Program
+
+	Python supports to work with procedural programming and object oriented programming techniques.
+
+			Object Oriented Programming Systems (OOPs)
+
+1. In Python, everything is object like integer object, list object, string object....etc
+2. Components of OOPs;
+	a. class
+	b. object
+3. Features of OOPs;
+	a. Data Hiding	(not supported in Python)
+	b. Data Abstraction - process of extracting relevant information while ignoring
+			      irrelevant information.
+	c. Data Encapsulation - Grouping data members(attributes) and member functions
+				(methods) into a single unit is called data encapsulation
+	d. Inheritance
+	e. Polymorphism
+		i. Method Overloading - not supported in python
+		ii. Operator Overloading - supported in python
+
+class (type)
+
+1. It is one of the main components OOPs
+2. It is collection of fields (data members/attributes) and methods (member functions).
+					(or)
+   It is defined as collection of rules or template or design or blue print.
+3. Attributes is one of the properties in a class and it can be represented in following ways;
+	a. Instance variables	(object variables)
+	b. Static variables	(class variables)
+	c. Local variables 	(method variables)
+4. Method is also one of the properties in a class and it can be represented in following ways;
+	a. Instance methods
+	b. Static methods
+	c. Class methods
+
+Syntax:
+
+class class_name:
+      ''' documentation '''
+      attributes - Instance variables
+		   Static variables
+      methods - Instance methods
+		Static methods
+		Class methods
+
+Note: When class name is provided for a class it should always follow camel notation.
+
+5. Fields (Attributes) created in a class can be accessed directly in class.
+6. More than one class can be created in a single program but always with unique names.
+7. When fields (attributes) are created in a class then they can be in the following ways
+	a. variable  	public field , static variable
+ 	b. _variable	protected field, static variable
+	c. __variable	private field, static variable
+8. When field in class is created with 2 underscores preceeded to it, internally python will change that variable name and it is called "name mangling".
+   Name Mangling is a mechanism where python internally changes the user created attribute (or) field with 2 underscores with a small change to that name;
+
+	__variable	->  name mangling to 	-> 	_classname__variable
+9. public fields(attributes) will work in and outside the class.
+   protected fields (attributes) will work in and outside the class.
+   private fields (attributes) woll work inside the class but not outside the class.
+
+	The above fields public, protected and private inside the class works directly.
+        The above fields public and protected works outside the class with class name preceeded to it and private field works outside the class with mangled name.
+
+Example 1:
+
+class Sample:
+    a = 177         # static variable & public variable
+    _b = 152        # static variable & protected variable
+    __c = 111       # static variable & private variable
+    print("Inside class")
+    print(a)
+    print(_b)
+    print(__c)
+
+
+print("Outside class")
+print(Sample.a)
+print(Sample._b)
+#print(Sample.__c)	Error
+print(Sample._Sample__c)
+
+Output:
+	Inside class
+	177
+	152
+	111
+	Outside class
+	177
+	152
+	111
+
+10. Builtin attributes  (every class is provided with these attributes)
+
+	a. __bases__
+	b. __base__
+	c. __name__
+	d. __dict__
+	e. __doc__
+	f. __module__
+	g. __class__ 
