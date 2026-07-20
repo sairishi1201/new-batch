@@ -6824,3 +6824,317 @@ Output:
 	e. __doc__
 	f. __module__
 	g. __class__ 
+
+	s = Sample()
+s.display()
+
+	(or)
+
+class Sample:
+    def __init__(self):
+        print('From parameterless constructor')
+        self.display()
+
+    def display(self):
+        print("From display method of class Sample")
+
+Sample()  # Anonymous instance
+
+	(or)
+
+class Sample:
+    def __init__(self):
+        print('From parameterless constructor')
+
+    def display(self):
+        print("From display method of class Sample")
+
+
+Sample().display()  # Method Chaining
+
+Example 6: Write a program to count number of references an object has for a class?
+
+	getrefcount() - of sys module - returns number of references an object has.
+
+import sys
+
+class Demo:
+    def __init__(self):
+        print("From constructor of class Demo")
+
+d1 = Demo()
+d2 = d1
+d3 = d1
+d4 = d1
+print("No. of reference an object has...",sys.getrefcount(d1))
+print("No. of reference an object has...",sys.getrefcount(d1)-1)
+
+Destructor
+
+1. It is a special method created by name __del__() with self parameter.
+2. It does not destroy object rather it performs cleanup activity and releases the resources that object was holding.
+3. It just provides confirmation about the release of resources.
+4. It is implicitly called for execution.
+
+Example:
+
+class Demo:
+    def __init__(self):
+        print("From constructor of class Demo")
+
+    def __del__(self):
+        print("From destructor of class Demo")
+
+
+d1 = Demo()
+
+Nested Methods
+
+1. A method which is created inside another method of a class is called nested method.
+2. Nested method will not have self parameter.
+3. Nested method should be called from outer method (which is in class).
+
+Example:
+
+class Demo:
+    def m1(self):
+        print("From m1 method of class Demo")
+        def m2():
+            print("From m2 nested method")
+        m2() # call to nested method
+
+d = Demo()
+d.m1()
+
+Static variables
+
+1. These variables are created in a class and they are accessed with class name.
+2. These variables can be used in all methods of a class by class name.
+3. These variables can be accessed outside the class by class name and object.
+4. Memory to these variables will be allocated only for once.
+
+Example:
+
+class Demo:
+    x = 15  # static variable/field
+
+    def __init__(self):
+        Demo.x = Demo.x + 10
+        self.show()
+
+    def show(self):
+        Demo.x = Demo.x + 10
+
+
+d = Demo()
+print("static x value is...", d.x)
+print("static x value is...", Demo.x)
+
+Static methods
+
+1. These methods are created using @staticmethod decorator.
+2. These methods will not have any parameter.
+3. These methods will access static variables with class name.
+4. These methods are not aware of the class in which they are created.
+5. These methods are helpful when some logic of the class need to be developed independent.
+6. More than one static method can be created in a class.
+
+class methods
+
+1. These methods are created using @classmethod decorator.
+2. These methods are created by a parameter called cls.
+3. cls parameter reflect to class name in which this method is created.
+4. These methods are aware of the class in which they are created.
+5. More than one class method can be created in a class.
+6. These methods will access static variables with cls parameter.
+
+Example:
+
+class Demo:
+    a = 29
+
+    @staticmethod
+    def sm():
+        print("From static method")
+        Demo.a = Demo.a + 12
+
+    @classmethod
+    def cm(cls):
+        print("From class method")
+        print(type(cls))
+        cls.a = cls.a + 20
+
+    def display(self):
+        print("a =", Demo.a)
+
+
+d = Demo()
+Demo.sm()
+Demo.cm()
+d.display()
+
+Differences between static and class methods
+
+		static method									class method
+	1. @statemethod decorator is used					1. @classmethod decorator is used
+	2. no parameter									2. one parameter - cls
+	3. access to static variables thru	class name.			3. access to static variables thru cls parameter.
+	4. No class dependency								4. Class dependency.
+
+Passing object of one class as argument to another class
+
+1. Object created to one class can be sent as argument to a method of another class.
+2. It will support to access the data of one class within the other class.
+
+Example:
+
+class Product:
+    def __init__(self):
+        self.prod_id = 0
+        self.prod_name = ""
+        self.quantity = 0
+        self.price = 0
+
+    def get_prod_info(self):
+        self.prod_id = int(input("Enter Product ID : "))
+        self.prod_name = input("Enter Product Name : ")
+        self.quantity = int(input("Enter Quantity : "))
+        self.price = int(input("Enter Price : "))
+
+
+class Billing:
+    def __init__(self):
+        self.amount = 0
+        self.gst = 0
+        self.tot_amt = 0
+
+    def calculate(self, prod):
+        self.amount = prod.quantity * prod.price
+        self.gst = self.amount * 14 / 100
+        self.tot_amt = self.amount + self.gst
+
+    def display_info(self, prod):
+        print("Product Id :", prod.prod_id)
+        print("Product Name :", prod.prod_name)
+        print("Quantity :", prod.quantity)
+        print("Price :", prod.price)
+        print("Amount :", self.amount)
+        print("GST :", self.gst)
+        print("Total Amount :", self.tot_amt)
+
+
+p = Product()  # instance of Product class
+p.get_prod_info()
+b = Billing()  # instance of billing class
+b.calculate(p)
+b.display_info(p)
+
+Inner class
+
+1. A class which is created within the other class is called inner class (or) nested class (or) container class (or) synonymous class (or) composition.
+2. It creates has-a relationship between classes.
+	Example: 	Car				has-a	Sterio
+				Company		has-a	Department
+				Department	has-a	Employees
+3. Inner class is dependent on outer class.
+4. To access inner class reference of outer class becomes must.
+
+Example 1:
+
+class Car:
+    def __init__(self):
+        self.car_name = ''
+
+    def get_car_name(self):
+        self.car_name = 'Hundai'
+
+    def show_car_name(self):
+        print("Name of Car :", self.car_name)
+
+    class Sterio:	# inner class (or) container class
+        def __init__(self):
+            self.sterio_name = ''
+
+        def get_sterio_name(self):
+            self.sterio_name = 'Pioneer'
+
+        def show_sterio_name(self):
+            print("Name of sterio :", self.sterio_name)
+
+
+c = Car()  # instance of outer class
+s = Car.Sterio() # instance of inner class
+c.get_car_name()
+s.get_sterio_name()
+c.show_car_name()
+s.show_sterio_name()
+
+Example 2: 
+
+class Car:
+    def __init__(self):
+        self.car_name = ''
+
+    def get_car_name(self):
+        self.car_name = 'Hundai'
+        self.s.get_sterio_name()
+
+    def show_car_name(self):
+        print("Name of Car :", self.car_name)
+        self.s.show_sterio_name()
+
+    class Sterio:
+        def __init__(self):
+            self.sterio_name = ''
+
+        def get_sterio_name(self):
+            self.sterio_name = 'Pioneer'
+
+        def show_sterio_name(self):
+            print("Name of sterio :", self.sterio_name)
+
+    s = Sterio()  # instance of inner class as a member of outer class
+
+
+c = Car()  # instance of outer class
+c.get_car_name()
+c.show_car_name()
+
+Composition vs Aggregation (both are has-a relation)
+
+Composition
+	Outer class object (container object)
+	Inner class object (contained object)
+
+	When there is no chance of creating contained object without container object, which means container object and contained objects are strongly associated and it is called composition.
+	one object owns another object.
+	If outer object is destroyed then automatically inner object also gets destroyed.
+	It is strong dependency.
+
+	Representation of composition - refer to .png file
+
+Aggregation
+	When there is a chance of creating contained object without container object, which means container and contained objects are weakly associated and it is called aggregation.
+	One object uses another object.
+	If outer class object is destroyed still other class object will be in working.
+
+	Representation of aggregation - refer to .png file
+
+Garbage Collector
+
+1. In Python, Memory allocation and deallocation is in the control of Python.
+2. As a Python programmer we need not bother about memory allocation and deallocation process.
+3. Python provides a module called "gc", which need to be imported.
+4. Garbage collector will destroy/deallocate memory of those objects which were not referred from long time.
+5. It is by default enabled.
+6. Based on the requirement garbage collection can be disabled and enabled.
+
+Example:
+
+import gc
+
+print(gc.isenabled())
+gc.disable()
+print(gc.isenabled())
+gc.enable()
+print(gc.isenabled())
